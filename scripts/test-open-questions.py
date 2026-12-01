@@ -13,8 +13,11 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parent.parent
-KEY = 'quiz-tepla-1er-parcial-v1'
-DATA = json.loads((ROOT / 'subjects/tepla/1er-parcial/questions.json').read_text(encoding='utf-8'))
+# Ningún parcial publicado usa openQuestions: el servidor de abajo sirve este banco de prueba en /subjects/prueba/abiertas/.
+FIXTURE = ROOT / 'scripts/fixtures/abiertas'
+FIXTURE_URL = '/subjects/prueba/abiertas/'
+KEY = 'quiz-prueba-abiertas-v1'
+DATA = json.loads((FIXTURE / 'questions.json').read_text(encoding='utf-8'))
 OPEN = [q for q in DATA['questions'] if q['type'] == 'info']
 CLOSED = [q for q in DATA['questions'] if q['type'] != 'info']
 
@@ -53,6 +56,12 @@ class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_args):
         pass
 
+    def translate_path(self, path):
+        url = path.split('?', 1)[0].split('#', 1)[0]
+        if url.startswith(FIXTURE_URL):
+            return str(FIXTURE / (url[len(FIXTURE_URL):] or 'index.html'))
+        return super().translate_path(path)
+
 
 def run(channel):
     server = ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietHandler, directory=str(ROOT)))
@@ -68,7 +77,7 @@ def run(channel):
             page = context.new_page()
             errors = []
             page.on('pageerror', lambda error: errors.append(str(error)))
-            page.goto(base + '/subjects/tepla/1er-parcial/')
+            page.goto(base + FIXTURE_URL)
             expect(page.locator('#practiceMode')).to_be_visible()
 
             # Old stored progress has neither practice nor writtenAnswers.
@@ -116,10 +125,9 @@ def run(channel):
             page.get_by_role('button', name='Todas en una página', exact=True).click()
             expect(page.locator('#main textarea')).to_have_count(len(OPEN))
             page.locator('#main textarea').nth(1).fill('Segundo desarrollo')
-            page.locator('#sectionFilter').select_option('Resumen 2024')
-            expect(page.locator('#main textarea')).to_have_count(3)
-            page.locator('#sectionFilter').select_option('Modelo 2025')
-            expect(page.locator('#main textarea')).to_have_count(10)
+            for section in ['Resumen 2024', 'Modelo 2025']:
+                page.locator('#sectionFilter').select_option(section)
+                expect(page.locator('#main textarea')).to_have_count(sum(q.get('section') == section for q in OPEN))
             page.locator('#sectionFilter').select_option('all')
             page.locator('#noTopics').click()
             expect(page.locator('#main textarea')).to_have_count(0)
@@ -170,19 +178,19 @@ def run(channel):
             page.locator('#syncMake').click()
             expect(page.locator('#syncMsg')).to_contain_text('en este mismo parcial en el otro dispositivo')
             code = page.locator('#syncOut').input_value()
-            assert code.startswith('tepla.1er-parcial.'), code
+            assert code.startswith('prueba.abiertas.'), code
             saved = page.evaluate('(key) => JSON.parse(localStorage.getItem(key))', KEY)
             other = browser.new_context(reduced_motion='reduce')
             other.route('https://fonts.**', lambda route: route.abort())
             page2 = other.new_page()
             page2.on('pageerror', lambda error: errors.append(str(error)))
-            page2.goto(base + '/subjects/tepla/1er-parcial/')
+            page2.goto(base + FIXTURE_URL)
             page2.locator('#filters').evaluate('(el) => el.open = true')
             page2.locator('#syncBtn').click()
-            page2.locator('#syncIn').fill('tepla.1er-parcial.zno-es-un-codigo')
+            page2.locator('#syncIn').fill('prueba.abiertas.zno-es-un-codigo')
             page2.locator('#syncLoad').click()
             expect(page2.locator('#syncMsg')).to_contain_text('no es válido')
-            page2.locator('#syncIn').fill(code.replace('tepla.1er-parcial.', 'asi.1er-parcial.'))
+            page2.locator('#syncIn').fill(code.replace('prueba.abiertas.', 'asi.1er-parcial.'))
             page2.locator('#syncLoad').click()
             expect(page2.locator('#syncMsg')).to_contain_text('otro parcial')
             # chat apps may wrap the code: whitespace is ignored
@@ -219,8 +227,8 @@ def run(channel):
             # on load) and marks in every other exam (a code without marks keeps the old format), and a code
             # from another version of the questions is rejected.
             rng = random.Random(1)
-            for n, bank_file in enumerate(sorted(ROOT.glob('subjects/*/*/questions.json'))):
-                slug, exam = bank_file.parent.parent.name, bank_file.parent.name
+            banks = [(f.parent.parent.name, f.parent.name, f) for f in sorted(ROOT.glob('subjects/*/*/questions.json'))]
+            for n, (slug, exam, bank_file) in enumerate(banks + [('prueba', 'abiertas', FIXTURE / 'questions.json')]):
                 bank = json.loads(bank_file.read_text(encoding='utf-8'))
                 answers, written = random_progress(bank, rng)
                 marked = [q['id'] for q in bank['questions'] if n % 2 and rng.random() < .2]
