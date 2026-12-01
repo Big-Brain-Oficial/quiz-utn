@@ -1,0 +1,117 @@
+{
+  "subject": "Banco de prueba",
+  "exam": "Preguntas abiertas",
+  "description": "Banco que solo usa scripts/test-open-questions.py: no se publica en el sitio.",
+  "accent": "#087F8C",
+  "accentDark": "#42C5CF",
+  "emptyFeedback": null,
+  "topicFilter": "multi",
+  "openQuestions": true,
+  "labels": {
+    "topics": "Unidades",
+    "allTopics": "Todas las unidades",
+    "noTopics": "Ninguna",
+    "feedback": "Explicación basada en el apunte",
+    "section": "Parcial"
+  },
+  "topics": {
+    "1": { "name": "Unidad 1", "color": "#E8772E" },
+    "2": { "name": "Unidad 2", "color": "#2F6FD6" }
+  },
+  "questions": [
+    {
+      "id": "prueba-abiertas-single",
+      "topic": "1",
+      "type": "single",
+      "catedra": false,
+      "text": "Pregunta de una sola respuesta.",
+      "opts": ["Primera", "Segunda", "Tercera", "Cuarta"],
+      "correct": [0],
+      "fb": "La correcta es la primera."
+    },
+    {
+      "id": "prueba-abiertas-multi",
+      "topic": "1",
+      "type": "multi",
+      "catedra": false,
+      "section": "Modelo 2025",
+      "text": "Pregunta de varias respuestas.",
+      "opts": ["Primera", "Segunda", "Tercera", "Cuarta"],
+      "correct": [0, 2]
+    },
+    {
+      "id": "prueba-abiertas-tf",
+      "topic": "2",
+      "type": "tf",
+      "catedra": false,
+      "section": "Modelo 2025",
+      "text": "Pregunta de verdadero o falso.",
+      "opts": ["Verdadero", "Falso"],
+      "correct": [1]
+    },
+    {
+      "id": "prueba-abiertas-match",
+      "topic": "2",
+      "type": "match",
+      "catedra": false,
+      "text": "Pregunta para relacionar.",
+      "stems": ["Uno", "Dos", "Tres"],
+      "choices": ["A", "B", "C"],
+      "correct": [0, 1, 2]
+    },
+    {
+      "id": "prueba-abiertas-modelo-1",
+      "topic": "1",
+      "type": "info",
+      "catedra": true,
+      "section": "Modelo 2025",
+      "text": "Primera pregunta abierta del modelo.",
+      "answer": "Respuesta orientativa de la primera pregunta abierta.",
+      "source": { "label": "Apunte de prueba, pág. 1", "page": 1, "confidence": "high", "img": "pagina.webp" }
+    },
+    {
+      "id": "prueba-abiertas-modelo-2",
+      "topic": "1",
+      "type": "info",
+      "catedra": true,
+      "section": "Modelo 2025",
+      "text": "Segunda pregunta abierta del modelo.",
+      "answer": "Respuesta orientativa de la segunda pregunta abierta."
+    },
+    {
+      "id": "prueba-abiertas-modelo-3",
+      "topic": "2",
+      "type": "info",
+      "catedra": true,
+      "section": "Modelo 2025",
+      "text": "Tercera pregunta abierta del modelo.",
+      "answer": "Respuesta orientativa de la tercera pregunta abierta."
+    },
+    {
+      "id": "prueba-abiertas-resumen-1",
+      "topic": "2",
+      "type": "info",
+      "catedra": false,
+      "section": "Resumen 2024",
+      "text": "Primera pregunta abierta del resumen.",
+      "answer": "Respuesta orientativa de la primera pregunta del resumen."
+    },
+    {
+      "id": "prueba-abiertas-resumen-2",
+      "topic": "2",
+      "type": "info",
+      "catedra": false,
+      "section": "Resumen 2024",
+      "text": "Segunda pregunta abierta del resumen.",
+      "answer": "Respuesta orientativa de la segunda pregunta del resumen."
+    },
+    {
+      "id": "prueba-abiertas-practica",
+      "topic": "1",
+      "type": "info",
+      "catedra": false,
+      "text": "Pregunta abierta de práctica, sin sección.",
+      "answer": "Respuesta orientativa de la práctica."
+    }
+  ]
+}

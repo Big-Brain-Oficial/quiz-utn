@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Banco de prueba: preguntas abiertas</title>
+<!-- scripts/test-open-questions.py sirve esta carpeta en /subjects/prueba/abiertas/ -->
+<script>try{var t=localStorage.getItem("quiz-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../../engine/quiz.css">
+</head>
+<body>
+<div id="app"></div>
+<script type="module">
+import { initQuiz } from "../../../engine/quiz.js";
+initQuiz({ slug: "prueba", exam: "abiertas" });
+</script>
+</body>
+</html>

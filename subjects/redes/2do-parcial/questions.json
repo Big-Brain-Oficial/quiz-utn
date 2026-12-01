@@ -8,13 +8,14 @@
   "topicFilter": "pick",
   "labels": {
     "topics": "Unidades",
-    "allTopics": "Todas las unidades"
+    "allTopics": "Todas las unidades",
+    "feedback": "Justificación"
   },
   "imageCaption": "Retroalimentación de la cátedra",
   "about": [
     "<p><b>De dónde salen las preguntas:</b> todas están sacadas, tal cual, del <b>PDF de parciales</b>: las revisiones de 24 intentos de la <i>Segunda Instancia de Evaluación (Cuestionario de Estudio)</i> del aula virtual (2023 y 2025). Las preguntas repetidas entre intentos aparecen una sola vez, y la respuesta correcta es la que da el aula virtual en la revisión.</p>",
-    "<p>Al responder se muestra la retroalimentación de la cátedra que traía la revisión (texto y diapositivas). El PDF, cortado en un archivo por intento, está en <a href=\"https://github.com/Big-Brain-Oficial/quiz-utn/tree/main/subjects/redes/2do-parcial/revisiones\" target=\"_blank\" rel=\"noopener noreferrer\">revisiones/</a>.</p>",
-    "<p><b>Teoría:</b> al responder, 175 preguntas muestran también el recorte de la diapositiva de los apuntes de la cátedra que respalda la respuesta, con el enlace a esa página del PDF; otras 11 tienen solo el enlace, porque la diapositiva trata el tema pero no da la respuesta. Las 33 restantes no tienen respaldo en estos apuntes (por ejemplo, las de criptografía, que el apunte de la Unidad 8 solo nombra en un repaso). Los apuntes (Unidades 4 a 9) están en <a href=\"https://github.com/Big-Brain-Oficial/quiz-utn/tree/main/subjects/redes/2do-parcial/sources\" target=\"_blank\" rel=\"noopener noreferrer\">sources/</a>.</p>",
+    "<p>Al responder se muestra la retroalimentación de la cátedra que traía la revisión (texto y diapositivas) y el recorte de la pregunta en la revisión de uno de los intentos, con la respuesta que marcó el aula virtual y el enlace a esa página del PDF. Cuando la revisión no traía una explicación (ni texto ni diapositiva), la escribimos a partir del apunte de teoría. El PDF, cortado en un archivo por intento, está en <a href=\"https://github.com/Big-Brain-Oficial/quiz-utn/tree/main/subjects/redes/2do-parcial/revisiones\" target=\"_blank\" rel=\"noopener noreferrer\">revisiones/</a>.</p>",
+    "<p><b>Teoría:</b> al responder, 175 preguntas muestran también el recorte de la diapositiva de los apuntes de la cátedra que respalda la respuesta, con el enlace a esa página del PDF; otras 16 tienen solo el enlace, porque la diapositiva trata el tema pero no da la respuesta. Las 28 restantes no tienen respaldo en estos apuntes (por ejemplo, las de criptografía, que el apunte de la Unidad 8 solo nombra en un repaso). Los apuntes (Unidades 4 a 9) están en <a href=\"https://github.com/Big-Brain-Oficial/quiz-utn/tree/main/subjects/redes/2do-parcial/sources\" target=\"_blank\" rel=\"noopener noreferrer\">sources/</a>.</p>",
     "<p><b>Unidades:</b> la revisión del aula virtual no dice de qué unidad es cada pregunta; la asignamos según el apunte de teoría donde está la respuesta, y las que no figuran en los apuntes, según el tema que tratan. Ninguna pregunta del cuestionario es de la Unidad 9 (administración de redes).</p>"
   ],
   "topics": {
@@ -54,13 +55,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "La MTU es un atributo de cada enlace: la cantidad de bytes que puede llevar el payload de su trama (por ejemplo, 1500 en Ethernet). La fragmentación no es lo que indica la MTU, sino lo que pasa cuando un datagrama no entra en ella.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 7,
         "confidence": "high",
         "crop": [[62.9, 18.7, 95.6, 48.9]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p7-4ab698.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 30.1]],
+        "img": "sources/pages/2023-10-24-1747-p11-de077d.webp"
       }
     },
     {
@@ -82,13 +90,20 @@
         2,
         4
       ],
-      "fb": "",
+      "fb": "La dirección 0.0.0.0 se usa como dirección «por defecto» en las tablas de ruteo y la toma temporalmente una máquina mientras arranca, hasta que aprende su dirección. Por las convenciones especiales, se permite solo en el arranque del sistema y nunca es una dirección válida de destino (pág. 15). Las pruebas de la pila local usan la red 127 (loopback).",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 14,
         "confidence": "high",
         "crop": [[2.8, 74.6, 100, 91.1], [0, 0, 100, 82, 15]],
         "img": "sources/pages/u4-direccionamiento-ip-p14-fc35b2.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 40.4]],
+        "img": "sources/pages/2023-11-21-1859-p8-511d58.webp"
       }
     },
     {
@@ -105,13 +120,20 @@
       "correct": [
         2
       ],
-      "fb": "",
+      "fb": "Un datagrama se fragmenta cuando no puede encapsularse en la trama del enlace por el que tiene que salir, y eso pasa en los enrutadores del camino, al pasar a un enlace de MTU menor. El destino no fragmenta, sino que reensambla los fragmentos.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 7,
         "confidence": "high",
         "crop": [[62.9, 48.3, 93.7, 73.3], [51.6, 49.5, 87.4, 67.2, 8]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p7-56633f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 33.1]],
+        "img": "sources/pages/2023-11-21-1859-p17-b52fc6.webp"
       }
     },
     {
@@ -131,7 +153,14 @@
         0,
         3
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 38.6]],
+        "img": "sources/pages/2023-10-24-1755-p27-37f5a7.webp"
+      }
     },
     {
       "id": "redes-p2-006",
@@ -148,13 +177,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "IP implementa un servicio de entrega sin conexión y no confiable (datagramas). Es la base sobre la que se apoyan el servicio de transporte confiable y los servicios de aplicación.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 4,
         "confidence": "high",
         "crop": [[0, 22, 100, 40]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p4-a3e51c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 7,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 49.5]],
+        "img": "sources/pages/2023-10-24-1822-p7-7bf69f.webp"
       }
     },
     {
@@ -172,11 +208,18 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "En el formato del datagrama, el encabezado sin opciones ocupa cinco palabras de 32 bits (de la versión a la dirección de destino): 5 × 4 = 20 bytes. Las opciones se suman a ese mínimo. 1500 bytes es la MTU de Ethernet (pág. 7), no el tamaño de un encabezado.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 5,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-0843.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 22 nov 2023, 08:43 (revisión del aula virtual)",
+        "crop": [[0, 55.1, 100, 100]],
+        "img": "sources/pages/2023-11-22-0843-p23-189ae5.webp"
       }
     },
     {
@@ -193,13 +236,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "Por las convenciones especiales de direccionamiento, el broadcast dirigido a una red o subred tiene todos los bits de la porción de host en 1. Con todos en 0, la dirección identifica a la red misma (pág. 15).",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 15,
         "confidence": "high",
         "crop": [[0, 0, 100, 82]],
         "img": "sources/pages/u4-direccionamiento-ip-p15-763ab7.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 39.1]],
+        "img": "sources/pages/2023-11-22-1601-p11-06b18d.webp"
       }
     },
     {
@@ -219,7 +269,19 @@
         1,
         3
       ],
-      "fb": ""
+      "fb": "El campo TTL (time to live) del encabezado limita la vida del datagrama: cada ruteador del camino lo decrementa y, cuando llega a cero, el datagrama se descarta y se avisa al origen con un mensaje ICMP de TTL excedido (pág. 27). Un TTL en cero no se ignora en ningún caso.",
+      "source": {
+        "file": "sources/u4-arp-rarp-ip-icmp.pdf",
+        "page": 5,
+        "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 18,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 40.2]],
+        "img": "sources/pages/2023-11-22-1601-p18-7a81f7.webp"
+      }
     },
     {
       "id": "redes-p2-010",
@@ -239,7 +301,19 @@
         3,
         4
       ],
-      "fb": ""
+      "fb": "El ruteo IP no modifica las direcciones del datagrama: el origen y el destino no cambian durante el trayecto (apunte de la Unidad 5, pág. 9), y la identificación del datagrama tampoco. El TTL se decrementa en cada salto y, como cambia el encabezado, el header checksum se recalcula.",
+      "source": {
+        "file": "sources/u4-arp-rarp-ip-icmp.pdf",
+        "page": 5,
+        "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 38.0]],
+        "img": "sources/pages/2023-10-24-1822-p25-1fc738.webp"
+      }
     },
     {
       "id": "redes-p2-011",
@@ -258,13 +332,20 @@
         1,
         3
       ],
-      "fb": "",
+      "fb": "Las opciones de IP son el registro de ruta, el ruteo estricto de fuente y el sello de hora (timestamp). «No fragmentar» no es una opción, sino un bit (D, Don't Fragment) del encabezado fijo (pág. 5).",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 11,
         "confidence": "high",
         "crop": [[0, 0, 100, 100], [0, 0, 100, 48, 12]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p11-20620e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 35.3, 100, 62.9]],
+        "img": "sources/pages/2023-11-21-1859-p24-ce78d6.webp"
       }
     },
     {
@@ -284,13 +365,20 @@
       "correct": [
         4
       ],
-      "fb": "",
+      "fb": "La cantidad de subredes es 2^N, con N los bits «robados» a la porción de host: para 8 subredes, 2^3 = 8, así que se avanzan 3 bits (de /24 a /27). Quedan 5 bits de host, que dan las 32 direcciones de cada subred.",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 22,
         "confidence": "high",
         "crop": [[3.0, 17.1, 94.3, 32.1]],
         "img": "sources/pages/u4-direccionamiento-ip-p22-909d56.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 43.4]],
+        "img": "sources/pages/2023-11-22-1822-p2-4628c9.webp"
       }
     },
     {
@@ -306,11 +394,18 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "Cada enlace tiene su MTU y un fragmento viaja como cualquier otro datagrama: si más adelante encuentra un enlace con una MTU menor, se vuelve a fragmentar. El reensamblado se hace recién en el destino.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 7,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 30.5]],
+        "img": "sources/pages/2023-11-22-1645-p25-21c2ac.webp"
       }
     },
     {
@@ -338,6 +433,13 @@
         "confidence": "high",
         "crop": [[0, 10, 100, 24], [0, 51.5, 100, 92]],
         "img": "sources/pages/u4-direccionamiento-ip-p12-53db18.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 15,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p15-b7af57.webp"
       }
     },
     {
@@ -361,13 +463,20 @@
         4,
         5
       ],
-      "fb": "",
+      "fb": "En el formato original del campo TOS, los tres primeros bits son la precedencia o prioridad (de 0 a 7), siguen los bits de baja demora, alto rendimiento, alta confiabilidad y costo, y el último no se usa. Después se modificó para acomodar el DSCP de DiffServ. Que la prioridad sea cero no indica descarte.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 6,
         "confidence": "high",
         "crop": [[0, 25, 100, 96]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p6-942086.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 41.1]],
+        "img": "sources/pages/2023-11-22-1601-p10-e3fa14.webp"
       }
     },
     {
@@ -393,13 +502,20 @@
         5,
         6
       ],
-      "fb": "",
+      "fb": "Una dirección IPv4 es un número de 32 bits que se escribe en notación decimal, en cuatro octetos. Tiene una porción de red y una porción de host, y la máscara marca dónde termina la de red: el router obtiene la dirección de red con un AND entre la dirección y la máscara (pág. 21). Por esa división, el espacio de direcciones es jerárquico y no plano.",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 5,
         "confidence": "high",
         "crop": [[0, 12.7, 99.0, 39.3], [14.9, 21.3, 89.2, 31.6, 8], [11.9, 27.2, 88.3, 44.0, 9]],
         "img": "sources/pages/u4-direccionamiento-ip-p5-81e4a2.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 43.4, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p28-4850df.webp"
       }
     },
     {
@@ -417,13 +533,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "Se reserva para loopback toda la red 127.0.0.0 (clase A, /8), destinada a pruebas de TCP/IP y a la comunicación entre procesos de la máquina local. 127.0.0.1 es solo una de las direcciones de ese rango.",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 14,
         "confidence": "high",
         "crop": [[0, 63.8, 100, 79.4]],
         "img": "sources/pages/u4-direccionamiento-ip-p14-a4cee2.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1102.pdf",
+        "page": 44,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:02 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-20-1102-p44-b7af57.webp"
       }
     },
     {
@@ -448,6 +571,13 @@
         "confidence": "high",
         "crop": [[0, 40.7, 100.0, 73.0]],
         "img": "sources/pages/u4-direccionamiento-ip-p10-f398c0.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1524.pdf",
+        "page": 5,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:24 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 66.0]],
+        "img": "sources/pages/2023-11-22-1524-p5-a6b773.webp"
       }
     },
     {
@@ -466,7 +596,19 @@
         0,
         3
       ],
-      "fb": ""
+      "fb": "VLSM divide una red en subredes con máscaras distintas según los hosts de cada una. Si en un paso posterior se toma una máscara más corta, el rango nuevo es más grande y puede incluir direcciones de subredes ya asignadas: esas direcciones se reutilizan y las subredes se solapan.",
+      "source": {
+        "file": "sources/u4-direccionamiento-ip.pdf",
+        "page": 25,
+        "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 31,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 37.9]],
+        "img": "sources/pages/2023-10-24-1801-p31-5f6341.webp"
+      }
     },
     {
       "id": "redes-p2-020",
@@ -484,13 +626,20 @@
         1,
         3
       ],
-      "fb": "",
+      "fb": "Con el bit de no fragmentar (DF) en 1, el datagrama no se fragmenta: si un router no puede enviarlo por la MTU del enlace de salida, lo descarta y devuelve un ICMP de destino inaccesible con código 4 («Fragmentation needed and DF set»). Con esos avisos se calcula la MTU mínima del camino.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 23,
         "confidence": "high",
         "crop": [[0, 0, 100, 40]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p23-537465.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 5,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 50.4]],
+        "img": "sources/pages/2023-10-24-1801-p5-74ceed.webp"
       }
     },
     {
@@ -513,6 +662,13 @@
         "confidence": "high",
         "crop": [[0, 3.3, 99.0, 19.3]],
         "img": "sources/pages/u4-direccionamiento-ip-p30-e077b8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 4,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 36.0]],
+        "img": "sources/pages/2023-11-20-1709-p4-a25456.webp"
       }
     },
     {
@@ -539,6 +695,13 @@
         "confidence": "high",
         "crop": [[0, 21.1, 100, 63.7]],
         "img": "sources/pages/u4-direccionamiento-ip-p14-ed8039.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 7,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 46.7]],
+        "img": "sources/pages/2023-11-21-1859-p7-368fb5.webp"
       }
     },
     {
@@ -566,6 +729,13 @@
         "confidence": "high",
         "crop": [[0, 10, 100, 86]],
         "img": "sources/pages/u4-direccionamiento-ip-p11-2dea0f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 18,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 46.8]],
+        "img": "sources/pages/2023-11-21-1859-p18-925ab8.webp"
       }
     },
     {
@@ -587,11 +757,18 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "El agotamiento de direcciones se abordó con subnetting, que cubre varios segmentos con una sola dirección de clase C (pág. 19), con VLSM, que adapta la máscara a los hosts de cada subred para no desaprovechar direcciones (pág. 25), y con NAT (apunte de ARP, RARP, IP e ICMP, págs. 50-51).",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 17,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 42.7]],
+        "img": "sources/pages/2023-10-24-1822-p9-22de30.webp"
       }
     },
     {
@@ -616,6 +793,13 @@
         "confidence": "high",
         "crop": [[11.9, 43.8, 88.3, 55.6]],
         "img": "sources/pages/u4-direccionamiento-ip-p9-9bc422.webp"
+      },
+      "origin": {
+        "file": "revisiones/2025-11-18-1310.pdf",
+        "page": 3,
+        "label": "Cuestionario de estudio, 18 nov 2025, 13:10 (revisión del aula virtual)",
+        "crop": [[0, 49.5, 100, 100]],
+        "img": "sources/pages/2025-11-18-1310-p3-f5feb2.webp"
       }
     },
     {
@@ -631,7 +815,14 @@
       "correct": [
         0
       ],
-      "fb": "La afirmación es verdadera, el prefijo puede tener másca /32 y tiene como destino un host específico"
+      "fb": "La afirmación es verdadera, el prefijo puede tener másca /32 y tiene como destino un host específico",
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 61.4, 100, 100]],
+        "img": "sources/pages/2023-10-24-1747-p24-86b16f.webp"
+      }
     },
     {
       "id": "redes-p2-027",
@@ -647,12 +838,19 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "Cuando un router o un host se queda sin espacio de búfer, descarta el paquete y le envía al origen un mensaje ICMP Source Quench (disminución en origen) para que baje la velocidad de envío. El aviso va al remitente, no al destino.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 24,
         "confidence": "high",
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p24.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1657.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 21 nov 2023, 16:57 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 45.2]],
+        "img": "sources/pages/2023-11-21-1657-p8-b20df3.webp"
       }
     },
     {
@@ -672,7 +870,14 @@
         1,
         2
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 38.5]],
+        "img": "sources/pages/2023-10-24-1822-p12-20827a.webp"
+      }
     },
     {
       "id": "redes-p2-029",
@@ -689,13 +894,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "El mensaje ICMP Destino inaccesible lo genera un router y se envía al host de origen: significa que el router considera inalcanzable el destino, porque el host no existe o no se encuentra en esa red. Si llega del propio host de destino, el protocolo al que se intentó acceder no está activo.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 22,
         "confidence": "high",
         "crop": [[0, 42.6, 98.5, 75.6]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p22-fc28c4.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 36.6]],
+        "img": "sources/pages/2023-10-24-1755-p16-c1daec.webp"
       }
     },
     {
@@ -722,6 +934,13 @@
         "confidence": "high",
         "crop": [[62.9, 18.5, 94.1, 43.3]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p14-fdcf08.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 6,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p6-b7af57.webp"
       }
     },
     {
@@ -740,11 +959,18 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "Los mensajes ICMP Timestamp (sello de hora), solicitud 13 y respuesta 14, llevan las marcas de tiempo de cuándo se envió y se recibió la solicitud, en milisegundos. Con ellas se miden los tiempos del camino. Echo request/reply (ping) solo prueba la accesibilidad.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 28,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-2115.pdf",
+        "page": 20,
+        "label": "Cuestionario de estudio, 22 nov 2023, 21:15 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 39.9]],
+        "img": "sources/pages/2023-11-22-2115-p20-73079d.webp"
       }
     },
     {
@@ -763,7 +989,14 @@
         1,
         2
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 42.7, 100, 75.8]],
+        "img": "sources/pages/2023-10-24-1822-p28-718549.webp"
+      }
     },
     {
       "id": "redes-p2-033",
@@ -783,13 +1016,20 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "El tipo del mensaje ICMP dice que es un Destino inaccesible (tipo 3), y el código dice qué no se alcanzó: 6 es red de destino desconocida y 7 es host de destino desconocido.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 23,
         "confidence": "high",
         "crop": [[0, 0, 100, 18], [0, 43.8, 100, 51.3]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p23-cf4bb1.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 41.4]],
+        "img": "sources/pages/2023-11-22-1822-p19-b17afd.webp"
       }
     },
     {
@@ -805,13 +1045,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "El mensaje ARP tiene los campos HLEN y PLEN, que indican la longitud de las direcciones de hardware y de protocolo. Como esas longitudes varían, el formato del encabezado no es fijo.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 13,
         "confidence": "high",
         "crop": [[3, 49, 57, 78]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p13-067cc8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 31.6]],
+        "img": "sources/pages/2023-10-18-1847-p13-5c94d6.webp"
       }
     },
     {
@@ -836,6 +1083,13 @@
         "confidence": "high",
         "crop": [[62.9, 18.1, 95.5, 74.0]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p13-4e1e29.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 35.1]],
+        "img": "sources/pages/2023-11-18-2354-p2-e0c6c6.webp"
       }
     },
     {
@@ -852,13 +1106,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "Es un mensaje ICMP de tipo Destino inaccesible, y la necesidad de fragmentar la indica el campo código: el código 4 es «Fragmentation needed and DF set».",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 23,
         "confidence": "high",
         "crop": [[0, 0, 100, 40]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p23-537465.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 40.8]],
+        "img": "sources/pages/2023-11-22-1601-p16-fe3847.webp"
       }
     },
     {
@@ -893,6 +1154,13 @@
         "confidence": "high",
         "crop": [[36.7, 4.2, 96.4, 29.7]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p18-9eb8a5.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 3,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 59.7]],
+        "img": "sources/pages/2023-11-22-1645-p3-0bfbb8.webp"
       }
     },
     {
@@ -908,13 +1176,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "Las direcciones IPv4 encapsuladas en IPv6 son de dos tipos: el tipo 1, para túneles entre hosts IPv6, y el tipo 2, para que un host IPv4 se comunique con un host IPv6.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 34,
         "confidence": "high",
         "crop": [[0.9, 20.3, 89.6, 38.9]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p34-eb5137.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 40.0, 100, 70.7]],
+        "img": "sources/pages/2023-10-24-1755-p28-3f32c1.webp"
       }
     },
     {
@@ -930,13 +1205,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "La cabecera principal de IPv6 tiene 8 campos: versión, clase de tráfico, etiqueta de flujo, longitud de carga útil, siguiente cabecera, límite de saltos, dirección de origen y dirección de destino. La de IPv4 tiene 13 (pág. 5): versión, IHL, TOS, longitud total, identificación, flags, desplazamiento del fragmento, TTL, protocolo, checksum, origen, destino y opciones.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 32,
         "confidence": "high",
         "crop": [[30, 2, 100, 68]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p32-b2b59e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 51.3]],
+        "img": "sources/pages/2023-10-24-1755-p29-012e2d.webp"
       }
     },
     {
@@ -953,11 +1235,18 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "El jumbograma es la única opción de la cabecera salto a salto, que va inmediatamente después de la cabecera principal. La longitud de carga útil cuenta lo que sigue a la cabecera principal (pág. 32): no incluye esa cabecera, pero sí la cabecera de extensión salto a salto, de 8 bytes.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 40,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 38.4]],
+        "img": "sources/pages/2023-11-20-1709-p24-3bd611.webp"
       }
     },
     {
@@ -980,13 +1269,20 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "Para encriptar, IPv6 usa ESP, en modo transporte o en modo túnel, y para autenticar, un hash (MD5) del contenido del paquete que viaja en la cabecera de autenticación. Para eso, los extremos tienen que intercambiar antes las claves secretas.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 45,
         "confidence": "high",
         "crop": [[2.9, 15.1, 96.0, 39.1]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p45-bb2e25.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 43.3]],
+        "img": "sources/pages/2023-11-22-1601-p23-325385.webp"
       }
     },
     {
@@ -1005,11 +1301,18 @@
       "correct": [
         3
       ],
-      "fb": "",
+      "fb": "La cabecera principal de IPv6 tiene dos palabras de 32 bits con los campos de control (8 bytes) y las direcciones de origen y destino, de 128 bits cada una (32 bytes): 8 + 32 = 40 bytes. 20 bytes es el encabezado mínimo de IPv4.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 32,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 37.4]],
+        "img": "sources/pages/2023-11-20-1709-p27-6dcf9f.webp"
       }
     },
     {
@@ -1033,6 +1336,13 @@
         "confidence": "high",
         "crop": [[2.9, 12.5, 92.0, 24.5]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p35-ddc47b.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 43.8]],
+        "img": "sources/pages/2023-10-18-1847-p28-0db103.webp"
       }
     },
     {
@@ -1050,13 +1360,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "Las direcciones IPv6 se agrupan según un formato de prefijo: los primeros bits de la dirección dicen de qué tipo es (por ejemplo, 010 es unicast basada en proveedor, 1111 1111 es multicast).",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 33,
         "confidence": "high",
         "crop": [[0, 38, 100, 84]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p33-d42a2b.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 40.9]],
+        "img": "sources/pages/2023-10-18-1847-p29-5e4506.webp"
       }
     },
     {
@@ -1072,7 +1389,19 @@
       "correct": [
         1
       ],
-      "fb": "El significado es distinto pues el campo \"longitud total\" de IPv4 incluye el número de bytes de la cabecera del datagrama"
+      "fb": "El significado es distinto pues el campo \"longitud total\" de IPv4 incluye el número de bytes de la cabecera del datagrama",
+      "source": {
+        "file": "sources/u4-arp-rarp-ip-icmp.pdf",
+        "page": 32,
+        "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 20,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 35.2]],
+        "img": "sources/pages/2023-10-24-1801-p20-bed67d.webp"
+      }
     },
     {
       "id": "redes-p2-046",
@@ -1091,13 +1420,20 @@
         2,
         3
       ],
-      "fb": "",
+      "fb": "En IPv6 solo fragmenta el origen: los routers intermedios descartan el paquete y lo notifican por ICMPv6, por eso los hosts usan MTUs estándar o hacen el descubrimiento de la MTU del camino (Path MTU Discovery). Como los routers nunca fragmentan, no hace falta un bit de no fragmentar.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 42,
         "confidence": "high",
         "crop": [[51.6, 10.7, 93.1, 52.4], [20, 27, 97, 42, 43]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p42-edb495.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1657.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 21 nov 2023, 16:57 (revisión del aula virtual)",
+        "crop": [[0, 62.5, 100, 100]],
+        "img": "sources/pages/2023-11-21-1657-p2-b54ef7.webp"
       }
     },
     {
@@ -1113,13 +1449,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "Para dos computadores IPv6 que se comunican a través de una interred IPv4 se usan las direcciones de tipo 1, las de túneles entre hosts IPv6. El tipo 2 es para que un host IPv4 se comunique con un host IPv6.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 34,
         "confidence": "high",
         "crop": [[0.9, 20.3, 89.6, 38.9]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p34-eb5137.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 36.3, 100, 68.9]],
+        "img": "sources/pages/2023-10-24-1755-p16-afc283.webp"
       }
     },
     {
@@ -1139,13 +1482,20 @@
         2,
         3
       ],
-      "fb": "",
+      "fb": "IPv6 tiene dos mecanismos de autoconfiguración: DHCP y ND (descubrimiento de vecino). ND se basa en mensajes ICMPv6 de solicitud y anuncio de router: el host recibe el netid y arma su dirección concatenándole su MAC. ARP no es parte de ninguno de los dos.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 46,
         "confidence": "high",
         "crop": [[0, 7.4, 97.9, 29.9]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p46-72900d.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1525.pdf",
+        "page": 20,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:25 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 36.5]],
+        "img": "sources/pages/2023-11-22-1525-p20-220adb.webp"
       }
     },
     {
@@ -1163,7 +1513,19 @@
       "correct": [
         2
       ],
-      "fb": ""
+      "fb": "El apunte muestra el campo longitud de carga útil en la cabecera principal, con un máximo de 64K (65.536) bytes, pero no da un valor mínimo. La respuesta es la que marca la revisión del aula virtual.",
+      "source": {
+        "file": "sources/u4-arp-rarp-ip-icmp.pdf",
+        "page": 32,
+        "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 37.0]],
+        "img": "sources/pages/2023-10-18-1847-p21-489eca.webp"
+      }
     },
     {
       "id": "redes-p2-050",
@@ -1186,6 +1548,13 @@
         "confidence": "high",
         "crop": [[2.9, 59.1, 94.4, 76.4]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p40-51665e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 22,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 50.4]],
+        "img": "sources/pages/2023-11-18-2354-p22-125eda.webp"
       }
     },
     {
@@ -1209,6 +1578,13 @@
         "confidence": "high",
         "crop": [[51.6, 10.7, 92.6, 32.1]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p42-cb0eb6.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 31.2, 100, 75.7]],
+        "img": "sources/pages/2023-10-24-1822-p10-6c2ed2.webp"
       }
     },
     {
@@ -1235,6 +1611,13 @@
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 40,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 4,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 76.6]],
+        "img": "sources/pages/2023-10-24-1747-p4-5de866.webp"
       }
     },
     {
@@ -1257,6 +1640,13 @@
         "confidence": "high",
         "crop": [[0, 7.4, 97.8, 19.2]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p46-dce7d3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 32.7]],
+        "img": "sources/pages/2023-10-24-1747-p10-bdd51e.webp"
       }
     },
     {
@@ -1287,6 +1677,13 @@
         "confidence": "high",
         "crop": [[2.9, 15.1, 96.7, 27.1]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p40-b83243.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 32,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 70.5]],
+        "img": "sources/pages/2023-11-20-1100-p32-840ed9.webp"
       }
     },
     {
@@ -1326,6 +1723,13 @@
         "confidence": "high",
         "crop": [[8.3, 27.8, 90.9, 93.3]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p30-445c71.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 7,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 50.2]],
+        "img": "sources/pages/2023-11-22-1822-p7-d70cec.webp"
       }
     },
     {
@@ -1344,13 +1748,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "La interoperabilidad entre IPv4 e IPv6, necesaria para que convivan durante la transición, tiene tres enfoques: pilas duales (protocolos duales), túneles y traductores.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 47,
         "confidence": "high",
         "crop": [[2.9, 15.1, 93.6, 39.1]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p47-4bb522.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 35.6]],
+        "img": "sources/pages/2023-11-21-1859-p24-8bfc41.webp"
       }
     },
     {
@@ -1368,13 +1779,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "De los tres enfoques de interoperabilidad (pilas duales, túneles y traductores), la revisión toma como más utilizados los protocolos o pilas duales y el encapsulado en túnel.",
       "source": {
         "file": "sources/u4-arp-rarp-ip-icmp.pdf",
         "page": 47,
         "confidence": "high",
         "crop": [[2.9, 15.1, 93.6, 39.1]],
         "img": "sources/pages/u4-arp-rarp-ip-icmp-p47-4bb522.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 33.1]],
+        "img": "sources/pages/2023-11-22-1601-p19-b52fc6.webp"
       }
     },
     {
@@ -1398,13 +1816,20 @@
         3,
         5
       ],
-      "fb": "",
+      "fb": "Con el resumen de rutas, un router publica una sola ruta CIDR por un grupo de redes contiguas (por ejemplo, 10 redes conectadas). Así se publica menos información y las tablas tienen menos entradas, lo que ahorra memoria y procesamiento. Solo se puede hacer con direcciones contiguas.",
       "source": {
         "file": "sources/u4-direccionamiento-ip.pdf",
         "page": 38,
         "confidence": "high",
         "crop": [[10.7, 7.4, 86.8, 58.3], [11.3, 23.0, 87.9, 47.6, 39]],
         "img": "sources/pages/u4-direccionamiento-ip-p38-330e00.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 44.9]],
+        "img": "sources/pages/2023-11-21-1859-p25-7b0d4c.webp"
       }
     },
     {
@@ -1431,6 +1856,13 @@
         "confidence": "high",
         "crop": [[0, 48.4, 51.4, 65.5]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p1-f18e82.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 30,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 53.9]],
+        "img": "sources/pages/2023-11-20-1709-p30-4cca2e.webp"
       }
     },
     {
@@ -1446,13 +1878,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "En las tablas de ruteo solo se guardan direcciones IP, no direcciones físicas. La dirección física del próximo salto se resuelve recién al enviar el datagrama.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 8,
         "confidence": "high",
         "crop": [[12.2, 80.4, 84.4, 92.4]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p8-d7f88f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1631.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:31 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 30.5]],
+        "img": "sources/pages/2023-11-22-1631-p8-21c2ac.webp"
       }
     },
     {
@@ -1468,7 +1907,14 @@
       "correct": [
         0
       ],
-      "fb": "Por su sencillez y facilidad de administración, muchos dispositivos (algunos routers para pequeñas oficinas, por ejemplo) tienen activado RIP por defecto. También puede ocurrir encontrarse con firewalls que soportan RIP pero no OSPF o EIGRP"
+      "fb": "Por su sencillez y facilidad de administración, muchos dispositivos (algunos routers para pequeñas oficinas, por ejemplo) tienen activado RIP por defecto. También puede ocurrir encontrarse con firewalls que soportan RIP pero no OSPF o EIGRP",
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 35.4]],
+        "img": "sources/pages/2023-11-22-1822-p28-97474d.webp"
+      }
     },
     {
       "id": "redes-p2-060",
@@ -1485,13 +1931,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "Una tabla de ruteo responde a tres preguntas: qué información hay en ella, que la definen los protocolos de ruteo; cómo llegó, por ruteo estático o dinámico; y cómo se usa para decidir, que es el algoritmo de reenvío.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 2,
         "confidence": "high",
         "crop": [[13.7, 48.3, 82.4, 64.4]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p2-ea7048.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 68.6, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p16-77013a.webp"
       }
     },
     {
@@ -1508,13 +1961,20 @@
       "correct": [
         2
       ],
-      "fb": "",
+      "fb": "Todos los mensajes OSPF tienen el mismo encabezado fijo de 24 bytes, seguido del contenido propio de cada tipo de mensaje.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 35,
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p35-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 33.1]],
+        "img": "sources/pages/2023-11-22-1645-p2-b52fc6.webp"
       }
     },
     {
@@ -1539,6 +1999,13 @@
         "confidence": "high",
         "crop": [[17.4, 64.3, 87.1, 81.7]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p2-15605c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1748.pdf",
+        "page": 14,
+        "label": "Cuestionario de estudio, 22 nov 2023, 17:48 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 60.0]],
+        "img": "sources/pages/2023-11-22-1748-p14-f59837.webp"
       }
     },
     {
@@ -1562,6 +2029,13 @@
         "confidence": "high",
         "crop": [[13.5, 17.7, 85.0, 88.8]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p13-7374f6.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1631.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:31 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 38.6]],
+        "img": "sources/pages/2023-11-22-1631-p24-cfecbe.webp"
       }
     },
     {
@@ -1586,7 +2060,14 @@
         2
       ],
       "fb": "",
-      "img": "img/redes-p2-064.webp"
+      "img": "img/redes-p2-064.webp",
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p19-b7af57.webp"
+      }
     },
     {
       "id": "redes-p2-065",
@@ -1606,7 +2087,14 @@
         3
       ],
       "fb": "",
-      "img": "img/redes-p2-065.webp"
+      "img": "img/redes-p2-065.webp",
+      "origin": {
+        "file": "revisiones/2023-11-22-1748.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 22 nov 2023, 17:48 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 68.3]],
+        "img": "sources/pages/2023-11-22-1748-p29-59d1d0.webp"
+      }
     },
     {
       "id": "redes-p2-066",
@@ -1631,13 +2119,20 @@
         4,
         5
       ],
-      "fb": "",
+      "fb": "La tabla de enrutamiento tiene la dirección IP de la red de destino, la máscara de subred, la dirección IP del próximo salto, la interfaz de salida, la métrica (costo) y el protocolo del que salió la información. No guarda la dirección IP de origen.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 4,
         "confidence": "high",
         "crop": [[13.7, 28.2, 80.0, 72.3]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p4-8859e8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 41.1]],
+        "img": "sources/pages/2023-11-22-1645-p8-e3fa14.webp"
       }
     },
     {
@@ -1656,7 +2151,7 @@
         1,
         3
       ],
-      "fb": "",
+      "fb": "Solo los routers deben rutear datagramas. Un host que recibe un datagrama cuya dirección no coincide con ninguna de sus interfaces lo descarta y genera un ICMP al origen. La revisión también da por correcto conmutarlo a la ruta por defecto, que es la última entrada que compara el algoritmo de ruteo (pág. 8).",
       "note": "En el cuestionario es de opción simple, pero la cátedra da como correctas dos opciones: cualquiera de las dos suma el puntaje completo.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
@@ -1664,6 +2159,13 @@
         "confidence": "high",
         "crop": [[9.5, 48.5, 88.9, 83.2]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p9-f71aef.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-0843.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 22 nov 2023, 08:43 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 55.4]],
+        "img": "sources/pages/2023-11-22-0843-p23-40a712.webp"
       }
     },
     {
@@ -1681,7 +2183,14 @@
         1,
         2
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 32,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 33.2]],
+        "img": "sources/pages/2023-10-18-1847-p32-ff04d1.webp"
+      }
     },
     {
       "id": "redes-p2-070",
@@ -1699,7 +2208,14 @@
         1,
         3
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 42.3]],
+        "img": "sources/pages/2023-10-24-1747-p9-fa9209.webp"
+      }
     },
     {
       "id": "redes-p2-071",
@@ -1723,6 +2239,13 @@
         "confidence": "high",
         "crop": [[12.2, 59.1, 84.7, 64.4]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p8-d61f37.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-2115.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 22 nov 2023, 21:15 (revisión del aula virtual)",
+        "crop": [[0, 48.5, 100, 100]],
+        "img": "sources/pages/2023-11-22-2115-p19-a12c70.webp"
       }
     },
     {
@@ -1750,7 +2273,14 @@
         7
       ],
       "fb": "",
-      "img": "img/redes-p2-072.webp"
+      "img": "img/redes-p2-072.webp",
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 59.8]],
+        "img": "sources/pages/2023-11-18-2354-p13-d06527.webp"
+      }
     },
     {
       "id": "redes-p2-073",
@@ -1772,13 +2302,20 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "Las características del ruteo IP son: sin conexión, de máximo esfuerzo, controlado por tablas, salto al siguiente (cada router conoce solo el próximo salto) e información parcial.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 2,
         "confidence": "high",
         "crop": [[13.7, 20.3, 49.1, 48.4]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p2-f88817.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 32,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 66.2, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p32-e315d1.webp"
       }
     },
     {
@@ -1800,7 +2337,14 @@
         4
       ],
       "fb": "",
-      "img": "img/redes-p2-074.webp"
+      "img": "img/redes-p2-074.webp",
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 52.6]],
+        "img": "sources/pages/2023-11-22-1601-p21-111223.webp"
+      }
     },
     {
       "id": "redes-p2-075",
@@ -1815,7 +2359,14 @@
       "correct": [
         0
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 31.5]],
+        "img": "sources/pages/2023-10-24-1822-p10-2201e0.webp"
+      }
     },
     {
       "id": "redes-p2-076",
@@ -1847,6 +2398,13 @@
         "confidence": "high",
         "crop": [[30.6, 77.3, 68.2, 98.6]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p41-19e2e3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 58.5]],
+        "img": "sources/pages/2023-11-22-1822-p29-c96b86.webp"
       }
     },
     {
@@ -1878,6 +2436,13 @@
         "confidence": "high",
         "crop": [[12.5, 17.1, 87.4, 89.2]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p26-d6fc94.webp"
+      },
+      "origin": {
+        "file": "revisiones/2025-11-18-1310.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 18 nov 2025, 13:10 (revisión del aula virtual)",
+        "crop": [[0, 1.2, 100, 67.5]],
+        "img": "sources/pages/2025-11-18-1310-p9-475c47.webp"
       }
     },
     {
@@ -1901,7 +2466,14 @@
         3,
         4
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 41.6]],
+        "img": "sources/pages/2023-11-18-2354-p9-dae82d.webp"
+      }
     },
     {
       "id": "redes-p2-081",
@@ -1918,13 +2490,20 @@
       "correct": [
         2
       ],
-      "fb": "",
+      "fb": "Es RIP: cada router envía la tabla completa a todos sus vecinos, y ellos calculan las métricas e instalan solo las rutas estrictamente menores que las que ya tienen. La versión 2 mantiene ese funcionamiento, que es la implementación directa de vector distancia.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 11,
         "confidence": "high",
         "crop": [[13.5, 46.2, 83.0, 75.6]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p11-94cbf8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2025-11-18-1310.pdf",
+        "page": 14,
+        "label": "Cuestionario de estudio, 18 nov 2025, 13:10 (revisión del aula virtual)",
+        "crop": [[0, 1.2, 100, 32.9]],
+        "img": "sources/pages/2025-11-18-1310-p14-d26e06.webp"
       }
     },
     {
@@ -1941,13 +2520,20 @@
       "correct": [
         2
       ],
-      "fb": "",
+      "fb": "Según el algoritmo unificado de ruteo, si el destino no está directamente conectado, no coincide con ninguna entrada de la tabla y no hay ruta por defecto, se declara un error de ruteo: el datagrama se descarta y se avisa al origen con un ICMP.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 7,
         "confidence": "high",
         "crop": [[40, 63.5, 90, 75]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p7-783aea.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 49.7]],
+        "img": "sources/pages/2023-10-24-1801-p27-dfaa69.webp"
       }
     },
     {
@@ -1972,13 +2558,20 @@
         5,
         6
       ],
-      "fb": "",
+      "fb": "RIP versión 2 agrega soporte de classless, autenticación, etiquetado para BGP y multicast (las actualizaciones van a 224.0.0.9). El puerto UDP 520 ya lo usaba la versión 1 (pág. 11), y la convergencia lenta no se resuelve, porque es inherente a vector distancia.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 17,
         "confidence": "high",
         "crop": [[9.4, 18.3, 71.8, 89.0]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p17-a8a0d4.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1657.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 21 nov 2023, 16:57 (revisión del aula virtual)",
+        "crop": [[0, 38.7, 100, 100]],
+        "img": "sources/pages/2023-11-21-1657-p13-981be2.webp"
       }
     },
     {
@@ -2004,6 +2597,13 @@
         "confidence": "high",
         "crop": [[9.4, 18.3, 45.1, 36.9]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p17-3c5e39.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 50.4]],
+        "img": "sources/pages/2023-11-20-1709-p29-125eda.webp"
       }
     },
     {
@@ -2019,7 +2619,14 @@
       "correct": [
         0
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 30.5]],
+        "img": "sources/pages/2023-11-21-1859-p2-21c2ac.webp"
+      }
     },
     {
       "id": "redes-p2-087",
@@ -2036,13 +2643,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "Los prefijos de red se examinan del más largo al más corto (longest match), así las redes más específicas se comparan primero. La ruta por defecto se compara al final.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 8,
         "confidence": "high",
         "crop": [[12.2, 37.7, 82.5, 59.1]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p8-0e7b1e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-0843.pdf",
+        "page": 4,
+        "label": "Cuestionario de estudio, 22 nov 2023, 08:43 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 50.7]],
+        "img": "sources/pages/2023-11-22-0843-p4-93dd39.webp"
       }
     },
     {
@@ -2062,13 +2676,20 @@
         0,
         4
       ],
-      "fb": "",
+      "fb": "Las soluciones a la convergencia lenta de RIP son el máximo de 15 saltos, hold down, triggered updates, route poisoning (envenenamiento de rutas), split horizon (horizonte dividido) y split horizon con poison reverse. Solo mitigan el problema, porque es inherente a vector distancia.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 13,
         "confidence": "high",
         "crop": [[13.5, 25.2, 74.8, 68.9]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p13-5f39b6.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 38.6]],
+        "img": "sources/pages/2023-11-21-1859-p28-cfecbe.webp"
       }
     },
     {
@@ -2085,13 +2706,20 @@
       "correct": [
         2
       ],
-      "fb": "",
+      "fb": "En el ejemplo de split horizon con poison reverse, el router anuncia la ruta envenenada con 16 saltos. Como RIP admite como máximo 15 saltos (pág. 13), 16 equivale a infinito.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 15,
         "confidence": "high",
         "crop": [[0, 8, 100, 100]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p15-03b713.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 32,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 33.4]],
+        "img": "sources/pages/2023-11-22-1601-p32-bbde3c.webp"
       }
     },
     {
@@ -2107,7 +2735,14 @@
       "correct": [
         0
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 75.5, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p28-502361.webp"
+      }
     },
     {
       "id": "redes-p2-093",
@@ -2134,6 +2769,13 @@
         "confidence": "high",
         "crop": [[0.1, 41.0, 99.0, 95.8]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p42-49edf8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1705.pdf",
+        "page": 49,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:05 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-20-1705-p49-b7af57.webp"
       }
     },
     {
@@ -2174,6 +2816,13 @@
         "confidence": "high",
         "crop": [[10.9, 21.1, 87.6, 89.3]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p21-90cc51.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 30,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1801-p30-b7af57.webp"
       }
     },
     {
@@ -2189,13 +2838,20 @@
       "correct": [
         1
       ],
-      "fb": "",
+      "fb": "No: RIP versión 2 agrega classless, autenticación, etiquetado para BGP y multicast, pero la convergencia lenta sigue, porque es inherente a los protocolos de vector distancia.",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 17,
         "confidence": "high",
         "crop": [[9.4, 18.3, 71.8, 89.0]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p17-a8a0d4.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 33,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 29.3]],
+        "img": "sources/pages/2023-11-20-1100-p33-42089b.webp"
       }
     },
     {
@@ -2214,13 +2870,20 @@
         0,
         3
       ],
-      "fb": "",
+      "fb": "RIP es la implementación directa de vector distancia: cada router envía su tabla completa solo a sus vecinos, no a todos los routers. Con split horizon, además, no anuncia una ruta por la interfaz por la que la aprendió (págs. 13-14).",
       "source": {
         "file": "sources/u5-ruteo-y-ruteo-interno.pdf",
         "page": 11,
         "confidence": "high",
         "crop": [[13.5, 46.2, 83.0, 75.6], [0, 8, 100, 100, 14]],
         "img": "sources/pages/u5-ruteo-y-ruteo-interno-p11-5b0868.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 43.7]],
+        "img": "sources/pages/2023-10-24-1822-p29-7e7f29.webp"
       }
     },
     {
@@ -2247,6 +2910,13 @@
         "confidence": "high",
         "crop": [[0.8, 17.8, 97.3, 67.0]],
         "img": "sources/pages/u6-capa-de-transporte-p32-ddfc64.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 67.3]],
+        "img": "sources/pages/2023-10-24-1822-p27-ae88f8.webp"
       }
     },
     {
@@ -2270,6 +2940,13 @@
         "confidence": "high",
         "crop": [[0.8, 72.0, 97.3, 87.7]],
         "img": "sources/pages/u6-capa-de-transporte-p42-7ff76f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1631.pdf",
+        "page": 3,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:31 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 54.2]],
+        "img": "sources/pages/2023-11-22-1631-p3-7f6b4b.webp"
       }
     },
     {
@@ -2294,6 +2971,13 @@
         "page": 9,
         "confidence": "high",
         "img": "sources/pages/u6-capa-de-transporte-p9.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 54.7]],
+        "img": "sources/pages/2023-10-24-1822-p19-b87445.webp"
       }
     },
     {
@@ -2330,6 +3014,13 @@
         "confidence": "high",
         "crop": [[1.3, 12.9, 96.8, 78.9]],
         "img": "sources/pages/u6-capa-de-transporte-p37-c625a1.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 20,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p20-b7af57.webp"
       }
     },
     {
@@ -2356,13 +3047,20 @@
         5,
         6
       ],
-      "fb": "",
+      "fb": "Todas son características de funcionamiento de TCP según el apunte: entrega confiable de un flujo no estructurado de octetos, orientada a la conexión; circuito virtual entre procesos de distintas máquinas, con establecimiento, transmisión y liberación; full duplex; uso de buffers; un número de secuencia por octeto; la tupla (p, IPo, Po, IPd, Pd), y apertura activa en el cliente y pasiva en el servidor.",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 13,
         "confidence": "high",
         "crop": [[0, 35.3, 90.5, 90.1]],
         "img": "sources/pages/u6-capa-de-transporte-p13-34f2cd.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-19-1925.pdf",
+        "page": 20,
+        "label": "Cuestionario de estudio, 19 nov 2023, 19:25 (revisión del aula virtual)",
+        "crop": [[0, 29.1, 100, 72.6]],
+        "img": "sources/pages/2023-11-19-1925-p20-d2e479.webp"
       }
     },
     {
@@ -2389,6 +3087,13 @@
         "confidence": "high",
         "crop": [[3.7, 14.0, 95.4, 56.7]],
         "img": "sources/pages/u6-capa-de-transporte-p27-841f62.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 67.8]],
+        "img": "sources/pages/2023-10-24-1801-p28-0d21ae.webp"
       }
     },
     {
@@ -2418,6 +3123,13 @@
         "confidence": "high",
         "crop": [[0, 19.9, 98.6, 72.4]],
         "img": "sources/pages/u6-capa-de-transporte-p25-772173.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 67.6]],
+        "img": "sources/pages/2023-10-24-1822-p24-0392be.webp"
       }
     },
     {
@@ -2444,6 +3156,13 @@
         "confidence": "high",
         "crop": [[0.5, 18.2, 97.1, 71.6]],
         "img": "sources/pages/u6-capa-de-transporte-p30-fe6cba.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 67.6]],
+        "img": "sources/pages/2023-11-22-1822-p21-1d1a84.webp"
       }
     },
     {
@@ -2464,13 +3183,20 @@
         2,
         3
       ],
-      "fb": "",
+      "fb": "Las direcciones de la capa de transporte son los puertos, la abstracción de las conexiones lógicas de los procesos con la red (SAPs). Los gestiona el sistema operativo, se asignan mediante la abstracción de socket y se identifican con la tupla (p, IPo, Po, IPd, Pd). Una vez asignados, identifican unívocamente un proceso en una máquina.",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 6,
         "confidence": "high",
         "crop": [[2.1, 26.2, 96.1, 88.2]],
         "img": "sources/pages/u6-capa-de-transporte-p6-4adef9.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 58.0]],
+        "img": "sources/pages/2023-10-24-1801-p17-32d77e.webp"
       }
     },
     {
@@ -2492,12 +3218,19 @@
         2,
         4
       ],
-      "fb": "",
+      "fb": "En el control de flujo, cada extremo anuncia en cada segmento cuántos octetos pueden quedar pendientes de confirmación: la ventana del receptor (W), no la del emisor. Se ajusta dinámicamente según el estado del receptor, y una ventana 0 detiene el envío sin cerrar la conexión.",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 21,
         "confidence": "high",
         "img": "sources/pages/u6-capa-de-transporte-p21.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 43.0]],
+        "img": "sources/pages/2023-10-24-1822-p28-64d46e.webp"
       }
     },
     {
@@ -2521,6 +3254,13 @@
         "confidence": "high",
         "crop": [[0.8, 72.0, 97.3, 87.7]],
         "img": "sources/pages/u6-capa-de-transporte-p42-7ff76f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 60.1]],
+        "img": "sources/pages/2023-10-24-1747-p25-94f91c.webp"
       }
     },
     {
@@ -2539,13 +3279,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "TCP da entrega confiable de un flujo de octetos, orientada a la conexión: un circuito virtual entre procesos. Lo hace sobre IP, que es un servicio de datagramas no confiable, por eso también vale «entrega confiable sobre datagramas no confiables».",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 13,
         "confidence": "high",
         "crop": [[4.0, 44.8, 90.5, 54.7]],
         "img": "sources/pages/u6-capa-de-transporte-p13-96cb44.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1748.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 22 nov 2023, 17:48 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 36.4]],
+        "img": "sources/pages/2023-11-22-1748-p23-0abc6e.webp"
       }
     },
     {
@@ -2568,6 +3315,13 @@
         "confidence": "high",
         "crop": [[0.9, 25.7, 87.8, 39.5]],
         "img": "sources/pages/u6-capa-de-transporte-p43-2fec33.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 37.7]],
+        "img": "sources/pages/2023-10-24-1747-p16-21f043.webp"
       }
     },
     {
@@ -2600,6 +3354,13 @@
         "confidence": "high",
         "crop": [[0.9, 52.2, 96.4, 83.2], [0.9, 33.9, 97.5, 78.9, 45]],
         "img": "sources/pages/u6-capa-de-transporte-p44-1484b2.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 70.8]],
+        "img": "sources/pages/2023-11-22-1645-p10-92c039.webp"
       }
     },
     {
@@ -2629,6 +3390,13 @@
         "confidence": "high",
         "crop": [[0.9, 33.6, 97.4, 81.6]],
         "img": "sources/pages/u6-capa-de-transporte-p34-57501b.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 67.7]],
+        "img": "sources/pages/2023-10-24-1822-p11-f49d26.webp"
       }
     },
     {
@@ -2655,6 +3423,13 @@
         "confidence": "high",
         "crop": [[3.7, 31.0, 96.5, 71.6]],
         "img": "sources/pages/u6-capa-de-transporte-p39-2b68c3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 26,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 51.2]],
+        "img": "sources/pages/2023-10-24-1801-p26-96c469.webp"
       }
     },
     {
@@ -2681,6 +3456,13 @@
         "confidence": "high",
         "crop": [[3.7, 10.6, 90.5, 22.1]],
         "img": "sources/pages/u6-capa-de-transporte-p26-191e57.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 26,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 67.7]],
+        "img": "sources/pages/2023-10-24-1755-p26-f49d26.webp"
       }
     },
     {
@@ -2709,6 +3491,13 @@
         "confidence": "high",
         "crop": [[2.9, 15.0, 95.6, 94.2]],
         "img": "sources/pages/u6-capa-de-transporte-p10-30d576.webp"
+      },
+      "origin": {
+        "file": "revisiones/2025-11-18-1310.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 18 nov 2025, 13:10 (revisión del aula virtual)",
+        "crop": [[0, 1.2, 100, 41.4]],
+        "img": "sources/pages/2025-11-18-1310-p29-d077c8.webp"
       }
     },
     {
@@ -2739,6 +3528,13 @@
         "confidence": "high",
         "crop": [[5.1, 27.3, 91.9, 78.6], [0, 22, 100, 98, 4]],
         "img": "sources/pages/u6-capa-de-transporte-p3-898e35.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 20,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 53.3]],
+        "img": "sources/pages/2023-11-21-1859-p20-3312e6.webp"
       }
     },
     {
@@ -2756,11 +3552,18 @@
         0,
         2
       ],
-      "fb": "",
+      "fb": "Slow Start y Congestion Avoidance los aplica el propio emisor TCP con sus parámetros (cwnd y ssthresh), a partir de lo que ve en los ACK y en los RTO, sin que la red le avise. En TCP con ECN, en cambio, los routers notifican al origen la congestión incipiente (apunte de Introducción a QoS, pág. 23).",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 37,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 32.5]],
+        "img": "sources/pages/2023-10-18-1847-p11-22f1fa.webp"
       }
     },
     {
@@ -2777,13 +3580,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "UDP ofrece entrega no confiable sobre datagramas no confiables: agrega puertos a IP, sin conexión ni confirmaciones. Lo usan las aplicaciones que soportan ese modelo.",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 8,
         "confidence": "high",
         "crop": [[2.9, 18.3, 71.7, 32.8]],
         "img": "sources/pages/u6-capa-de-transporte-p8-71508e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 33.1]],
+        "img": "sources/pages/2023-11-20-1100-p16-b52fc6.webp"
       }
     },
     {
@@ -2804,13 +3614,20 @@
         2,
         3
       ],
-      "fb": "",
+      "fb": "Los números de secuencia de TCP son acumulativos, como un puntero: indican la posición del próximo octeto a recibir en el stream. Hay uno para cada sentido de la conexión (piggybacking), y el inicial (ISN) se asigna en forma aleatoria.",
       "source": {
         "file": "sources/u6-capa-de-transporte.pdf",
         "page": 15,
         "confidence": "high",
         "crop": [[2.1, 15.6, 93.2, 77.5]],
         "img": "sources/pages/u6-capa-de-transporte-p15-d9754c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 37.1]],
+        "img": "sources/pages/2023-11-21-1859-p21-dcc517.webp"
       }
     },
     {
@@ -2829,13 +3646,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "En un sistema con núcleo, un router que no participa del núcleo manda todo su tráfico al router de núcleo al que está conectado. Si el destino está detrás de otro router de núcleo, el paquete hace un salto extra, aunque haya un camino más corto por un router al que no está conectado.",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 9,
         "confidence": "high",
         "crop": [[0, 0, 100, 62]],
         "img": "sources/pages/u7-ruteo-avanzado-p9-fbcad1.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 39.5]],
+        "img": "sources/pages/2023-11-18-2354-p8-ee63dd.webp"
       }
     },
     {
@@ -2859,6 +3683,13 @@
         "confidence": "high",
         "crop": [[0, 76, 100, 97]],
         "img": "sources/pages/u7-ruteo-avanzado-p11-d72c98.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1525.pdf",
+        "page": 35,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:25 (revisión del aula virtual)",
+        "crop": [[0, 57.2, 100, 100]],
+        "img": "sources/pages/2023-11-22-1525-p35-3fbd19.webp"
       }
     },
     {
@@ -2880,13 +3711,20 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "En un sistema de ruteo con núcleo hay que definir qué routers participan del núcleo y cuáles no. Tiene el problema del salto extra y el de las redes ocultas, y no escala bien.",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 9,
         "confidence": "high",
         "crop": [[0, 0, 100, 62], [0, 0, 100, 80, 10]],
         "img": "sources/pages/u7-ruteo-avanzado-p9-14691e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 38.2]],
+        "img": "sources/pages/2023-11-18-2354-p28-cf35e6.webp"
       }
     },
     {
@@ -2903,11 +3741,18 @@
       "correct": [
         2
       ],
-      "fb": "",
+      "fb": "El BGP speaker también tiene que correr un IGP (por ejemplo, OSPF). Para publicar con un protocolo las rutas aprendidas con otro se usa la redistribución de rutas, junto con el etiquetado.",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 14,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 30.3, 100, 59.8]],
+        "img": "sources/pages/2023-11-21-1859-p2-d3a246.webp"
       }
     },
     {
@@ -2933,6 +3778,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 80]],
         "img": "sources/pages/u7-ruteo-avanzado-p10-f2aa74.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p8-b7af57.webp"
       }
     },
     {
@@ -2955,6 +3807,13 @@
         "page": 4,
         "confidence": "high",
         "img": "sources/pages/u7-ruteo-avanzado-p4.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 6,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 49.3]],
+        "img": "sources/pages/2023-10-24-1755-p6-d50121.webp"
       }
     },
     {
@@ -2977,13 +3836,20 @@
         3,
         5
       ],
-      "fb": "",
+      "fb": "BGP no es un protocolo de vector distancia puro, porque anuncia más que el siguiente salto. Los atributos del camino especifican el siguiente salto (la puerta de entrada al próximo sistema autónomo), la lista de sistemas autónomos del camino hasta el destino y si la información se aprendió de otro sistema autónomo. Junto con eso van las redes accesibles al final de esa ruta.",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 24,
         "confidence": "high",
         "crop": [[43.9, 20.2, 97.8, 61.6]],
         "img": "sources/pages/u7-ruteo-avanzado-p24-79eff8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1102.pdf",
+        "page": 39,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:02 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-20-1102-p39-b7af57.webp"
       }
     },
     {
@@ -3007,6 +3873,13 @@
         "confidence": "high",
         "crop": [[0.9, 73.6, 87.9, 80.6]],
         "img": "sources/pages/u7-ruteo-avanzado-p33-825c61.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 57.5]],
+        "img": "sources/pages/2023-10-24-1747-p23-b8c32d.webp"
       }
     },
     {
@@ -3031,6 +3904,13 @@
         "confidence": "high",
         "crop": [[0, 51.3, 92.2, 67.3]],
         "img": "sources/pages/u7-ruteo-avanzado-p13-abfe13.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 44.7]],
+        "img": "sources/pages/2023-10-24-1747-p8-88eee6.webp"
       }
     },
     {
@@ -3059,6 +3939,13 @@
         "confidence": "high",
         "crop": [[3.7, 17.1, 89.8, 79.1]],
         "img": "sources/pages/u7-ruteo-avanzado-p14-50fe1f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 15,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 55.3]],
+        "img": "sources/pages/2023-10-24-1822-p15-4dfa60.webp"
       }
     },
     {
@@ -3081,6 +3968,13 @@
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 13,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 64.4]],
+        "img": "sources/pages/2023-11-22-1601-p2-efbafc.webp"
       }
     },
     {
@@ -3110,6 +4004,13 @@
         "confidence": "high",
         "crop": [[14.7, 28.1, 86.1, 84.2]],
         "img": "sources/pages/u7-ruteo-avanzado-p16-6ce258.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 55.2]],
+        "img": "sources/pages/2023-11-22-1822-p25-eabd9c.webp"
       }
     },
     {
@@ -3153,6 +4054,13 @@
         "confidence": "high",
         "crop": [[0, 15.5, 92.2, 91.4]],
         "img": "sources/pages/u7-ruteo-avanzado-p13-0fb186.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 26,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p26-b7af57.webp"
       }
     },
     {
@@ -3170,13 +4078,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "Para acomodar el direccionamiento sin clases, BGP tiene que enviar la máscara con cada dirección. Para no agrandar el mensaje no envía la máscara como un número de 32 bits, sino un octeto con su longitud en bits seguido de la dirección.",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 22,
         "confidence": "high",
         "crop": [[0, 43.9, 97.5, 87.9]],
         "img": "sources/pages/u7-ruteo-avanzado-p22-60f65e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 14,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 48.6]],
+        "img": "sources/pages/2023-10-24-1822-p14-d8da43.webp"
       }
     },
     {
@@ -3199,6 +4114,13 @@
         "confidence": "high",
         "crop": [[3.7, 78.0, 91.9, 90.8]],
         "img": "sources/pages/u7-ruteo-avanzado-p14-1ad639.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1705.pdf",
+        "page": 48,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:05 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-20-1705-p48-b7af57.webp"
       }
     },
     {
@@ -3222,6 +4144,13 @@
         "confidence": "high",
         "crop": [[0.9, 14.9, 96.8, 60.3]],
         "img": "sources/pages/u7-ruteo-avanzado-p32-387e2d.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 41.9, 100, 100]],
+        "img": "sources/pages/2023-10-24-1747-p9-feceea.webp"
       }
     },
     {
@@ -3245,6 +4174,13 @@
         "page": 30,
         "confidence": "high",
         "img": "sources/pages/u7-ruteo-avanzado-p30.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 22,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1801-p22-b7af57.webp"
       }
     },
     {
@@ -3268,6 +4204,13 @@
         "confidence": "high",
         "crop": [[2.9, 20.8, 98.2, 64.1]],
         "img": "sources/pages/u7-ruteo-avanzado-p31-65fc88.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-0843.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 22 nov 2023, 08:43 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 52.2]],
+        "img": "sources/pages/2023-11-22-0843-p16-facbc6.webp"
       }
     },
     {
@@ -3291,6 +4234,13 @@
         "confidence": "high",
         "crop": [[0.9, 64.5, 96.8, 81.7]],
         "img": "sources/pages/u7-ruteo-avanzado-p32-158b65.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 15,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 51.2]],
+        "img": "sources/pages/2023-11-22-1822-p15-d050a5.webp"
       }
     },
     {
@@ -3320,6 +4270,13 @@
         "confidence": "high",
         "crop": [[6.5, 34.5, 82.0, 70.2], [0, 15.0, 97.3, 97.3, 26]],
         "img": "sources/pages/u7-ruteo-avanzado-p25-9648d4.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p23-b7af57.webp"
       }
     },
     {
@@ -3335,13 +4292,20 @@
       "correct": [
         0
       ],
-      "fb": "",
+      "fb": "Los atributos del camino de BGP se codifican como la tupla (tipo, longitud, valor). Así especifican, por ejemplo, el siguiente salto y la lista de sistemas autónomos del camino.",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 24,
         "confidence": "high",
         "crop": [[0, 60.8, 99.8, 91.5]],
         "img": "sources/pages/u7-ruteo-avanzado-p24-a3507c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1524.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:24 (revisión del aula virtual)",
+        "crop": [[0, 75.8, 100, 100]],
+        "img": "sources/pages/2023-11-22-1524-p27-63b4bd.webp"
       }
     },
     {
@@ -3368,13 +4332,20 @@
         5,
         7
       ],
-      "fb": "",
+      "fb": "BGP no es vector distancia ni estado de enlace, sino vector camino. Usa TCP en el puerto 179, que da una comunicación confiable y eficiente para el volumen de rutas de Internet, y envía actualizaciones incrementales, con rutas nuevas y retiradas, en lugar de tablas periódicas: entre actualizaciones solo manda keepalive. El puerto UDP 520 es el de RIP (apunte de la Unidad 5, pág. 11).",
       "source": {
         "file": "sources/u7-ruteo-avanzado.pdf",
         "page": 13,
         "confidence": "high",
         "crop": [[0, 51.3, 92.2, 73.2]],
         "img": "sources/pages/u7-ruteo-avanzado-p13-8bd982.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1748.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 22 nov 2023, 17:48 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 60.2]],
+        "img": "sources/pages/2023-11-22-1748-p28-2a5e17.webp"
       }
     },
     {
@@ -3401,13 +4372,20 @@
         6,
         7
       ],
-      "fb": "",
+      "fb": "En TCP con ECN, los routers notifican al origen una congestión incipiente sin descartar ningún paquete: es una notificación explícita. Requiere modificar los encabezados IP y TCP: en IP, los bits ECT y CE, y en TCP, los bits ECE y CWR (pág. 24).",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 23,
         "confidence": "high",
         "crop": [[0, 10, 100, 80]],
         "img": "sources/pages/u7-introduccion-a-qos-p23-5fba3b.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 40.5, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p29-814c89.webp"
       }
     },
     {
@@ -3428,13 +4406,20 @@
       "correct": [
         5
       ],
-      "fb": "",
+      "fb": "QoS significa cosas distintas para cada uno: muchas veces no se trata de dar mejor servicio a un tráfico que a otro, sino de que la red se mantenga predecible. La congestión juega un papel fundamental.",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 5,
         "confidence": "high",
         "crop": [[0.6, 72.7, 98.3, 84.1]],
         "img": "sources/pages/u7-introduccion-a-qos-p5-7096e1.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-0905.pdf",
+        "page": 31,
+        "label": "Cuestionario de estudio, 21 nov 2023, 09:05 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 59.4]],
+        "img": "sources/pages/2023-11-21-0905-p31-6c8cfc.webp"
       }
     },
     {
@@ -3463,6 +4448,13 @@
         "confidence": "high",
         "crop": [[1.8, 31.4, 98.2, 73.7]],
         "img": "sources/pages/u7-introduccion-a-qos-p22-b49bf6.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 68.3]],
+        "img": "sources/pages/2023-11-20-1100-p10-59d1d0.webp"
       }
     },
     {
@@ -3485,13 +4477,20 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "Los parámetros típicos de un SLA son la disponibilidad, el ancho de banda mínimo garantizado, la pérdida de paquetes, el retardo de ida y vuelta (RTT) y el jitter (la fluctuación del retardo).",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 7,
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p7-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1631.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:31 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 39.5]],
+        "img": "sources/pages/2023-11-22-1631-p17-ee63dd.webp"
       }
     },
     {
@@ -3520,6 +4519,13 @@
         "confidence": "high",
         "crop": [[1.4, 31.7, 93.9, 62.5]],
         "img": "sources/pages/u7-introduccion-a-qos-p17-dd113b.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 5,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 60.6]],
+        "img": "sources/pages/2023-11-22-1645-p5-c85cc4.webp"
       }
     },
     {
@@ -3548,6 +4554,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 78]],
         "img": "sources/pages/u7-introduccion-a-qos-p35-0ba114.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 53.2]],
+        "img": "sources/pages/2023-11-22-1822-p11-684e6c.webp"
       }
     },
     {
@@ -3572,6 +4585,13 @@
         "confidence": "high",
         "crop": [[0, 18, 100, 85]],
         "img": "sources/pages/u7-introduccion-a-qos-p13-ffeb69.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 64.9]],
+        "img": "sources/pages/2023-11-20-1100-p12-89e3b1.webp"
       }
     },
     {
@@ -3603,6 +4623,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 24]],
         "img": "sources/pages/u7-introduccion-a-qos-p49-724cf9.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-19-1925.pdf",
+        "page": 1,
+        "label": "Cuestionario de estudio, 19 nov 2023, 19:25 (revisión del aula virtual)",
+        "crop": [[0, 36.5, 100, 100]],
+        "img": "sources/pages/2023-11-19-1925-p1-87b3bb.webp"
       }
     },
     {
@@ -3631,6 +4658,13 @@
         "confidence": "high",
         "crop": [[0, 10, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p29-38af8d.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 14,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 58.8]],
+        "img": "sources/pages/2023-11-22-1822-p14-3d964f.webp"
       }
     },
     {
@@ -3671,6 +4705,13 @@
         "confidence": "high",
         "crop": [[9.5, 28.8, 95.9, 54.2], [0, 8, 100, 93, 34]],
         "img": "sources/pages/u7-introduccion-a-qos-p28-81b962.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-19-1925.pdf",
+        "page": 6,
+        "label": "Cuestionario de estudio, 19 nov 2023, 19:25 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-19-1925-p6-b7af57.webp"
       }
     },
     {
@@ -3695,6 +4736,13 @@
         "confidence": "high",
         "crop": [[1.4, 79.7, 93.9, 89.5]],
         "img": "sources/pages/u7-introduccion-a-qos-p17-0a2785.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 54.0]],
+        "img": "sources/pages/2023-11-21-1859-p11-a957b4.webp"
       }
     },
     {
@@ -3729,6 +4777,13 @@
         "confidence": "high",
         "crop": [[0, 23, 100, 85]],
         "img": "sources/pages/u7-introduccion-a-qos-p30-b082c3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-19-1925.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 19 nov 2023, 19:25 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 73.1]],
+        "img": "sources/pages/2023-11-19-1925-p19-03a604.webp"
       }
     },
     {
@@ -3752,6 +4807,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p47-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-19-1925.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 19 nov 2023, 19:25 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 57.6]],
+        "img": "sources/pages/2023-11-19-1925-p29-68fdff.webp"
       }
     },
     {
@@ -3774,7 +4836,14 @@
         1
       ],
       "fb": "Ver libro \"Redes e Internet de Alta Velocidad Rendimiento y Calidad de Servicio\" W. Stallings 2º Ed, pag. 526",
-      "img": "img/redes-p2-149.webp"
+      "img": "img/redes-p2-149.webp",
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 33,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 34.8]],
+        "img": "sources/pages/2023-10-18-1847-p33-bb9c10.webp"
+      }
     },
     {
       "id": "redes-p2-150",
@@ -3797,6 +4866,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p47-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 15,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 61.1]],
+        "img": "sources/pages/2023-10-24-1755-p15-808ddf.webp"
       }
     },
     {
@@ -3821,6 +4897,13 @@
         "confidence": "high",
         "crop": [[0, 10, 100, 44.5]],
         "img": "sources/pages/u7-introduccion-a-qos-p34-2f0ba1.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-0905.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 21 nov 2023, 09:05 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 63.4]],
+        "img": "sources/pages/2023-11-21-0905-p28-4d3902.webp"
       }
     },
     {
@@ -3839,13 +4922,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "Los mecanismos de QoS tienen tres componentes principales: QoS en cada nodo (admisión, encolamiento, descarte), la señalización de QoS y las políticas, gestión y contabilidad.",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 11,
         "confidence": "high",
         "crop": [[1.0, 15.2, 92.5, 47.5]],
         "img": "sources/pages/u7-introduccion-a-qos-p11-4b8a81.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1657.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 21 nov 2023, 16:57 (revisión del aula virtual)",
+        "crop": [[0, 63.7, 100, 100]],
+        "img": "sources/pages/2023-11-21-1657-p12-8270bf.webp"
       }
     },
     {
@@ -3872,6 +4962,13 @@
         "confidence": "high",
         "crop": [[4.5, 17.3, 95.9, 86.1]],
         "img": "sources/pages/u7-introduccion-a-qos-p28-4ab2a8.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 66.2]],
+        "img": "sources/pages/2023-10-24-1747-p17-8e5487.webp"
       }
     },
     {
@@ -3898,6 +4995,13 @@
         "confidence": "high",
         "crop": [[2.9, 19.0, 92.3, 84.0]],
         "img": "sources/pages/u7-introduccion-a-qos-p19-0dbe29.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 38.1, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p12-12a67d.webp"
       }
     },
     {
@@ -3922,6 +5026,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 93]],
         "img": "sources/pages/u7-introduccion-a-qos-p9-10fda3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 35.4, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p13-19d1d0.webp"
       }
     },
     {
@@ -3947,6 +5058,13 @@
         "confidence": "high",
         "crop": [[1.4, 13.7, 97.8, 47.1]],
         "img": "sources/pages/u7-introduccion-a-qos-p10-8a1fcc.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 51.1, 100, 100]],
+        "img": "sources/pages/2023-10-24-1747-p27-e98554.webp"
       }
     },
     {
@@ -3981,13 +5099,20 @@
         11,
         12
       ],
-      "fb": "",
+      "fb": "DiffServ no guarda estado por flujo, así que escala mejor. El usuario marca los paquetes (DSCP) según el SLA, los paquetes similares se agrupan (BA) y cada router aplica un comportamiento por salto (PHB), configurado en cada router por separado dentro de un ámbito DS. La complejidad va al borde y los routers del núcleo quedan simples. La reserva previa de recursos, el soft state y la señalización con RSVP son de IntServ.",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 37,
         "confidence": "high",
         "crop": [[1.0, 15.2, 96.0, 88.3], [9.5, 53.9, 95.9, 79.4, 28]],
         "img": "sources/pages/u7-introduccion-a-qos-p37-f03f6c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1524.pdf",
+        "page": 31,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:24 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-22-1524-p31-b7af57.webp"
       }
     },
     {
@@ -4008,7 +5133,14 @@
         1,
         3
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 22,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 36.2]],
+        "img": "sources/pages/2023-11-22-1601-p22-e5a464.webp"
+      }
     },
     {
       "id": "redes-p2-159",
@@ -4026,13 +5158,20 @@
         1,
         2
       ],
-      "fb": "",
+      "fb": "Cuando Internet mostró las fallas del modelo best effort, se trabajó en dos direcciones: dotar a IP de mecanismos de QoS (ISA/DS) y desarrollar un protocolo de conmutación rápida para los routers (MPLS).",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 8,
         "confidence": "high",
         "crop": [[0, 38.6, 97.1, 63.8]],
         "img": "sources/pages/u7-introduccion-a-qos-p8-12111e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 28,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 56.8]],
+        "img": "sources/pages/2023-10-24-1747-p28-42b0a8.webp"
       }
     },
     {
@@ -4056,6 +5195,13 @@
         "confidence": "high",
         "crop": [[8.1, 17.2, 97.7, 79.5]],
         "img": "sources/pages/u7-introduccion-a-qos-p50-a6aebc.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 64.8]],
+        "img": "sources/pages/2023-10-24-1747-p13-c9e592.webp"
       }
     },
     {
@@ -4075,13 +5221,20 @@
         1,
         3
       ],
-      "fb": "",
+      "fb": "Los trabajos de QoS buscaban contrarrestar los principales inconvenientes de Internet con el modelo best effort: la congestión y la variación del retardo (jitter).",
       "source": {
         "file": "sources/u7-introduccion-a-qos.pdf",
         "page": 8,
         "confidence": "high",
         "crop": [[0, 63.1, 97.1, 80.8]],
         "img": "sources/pages/u7-introduccion-a-qos-p8-5287de.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 18,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 36.9]],
+        "img": "sources/pages/2023-11-20-1100-p18-3cf2b0.webp"
       }
     },
     {
@@ -4107,6 +5260,13 @@
         "confidence": "high",
         "crop": [[0, 80.2, 76.8, 87.6]],
         "img": "sources/pages/u7-introduccion-a-qos-p8-c88063.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 2,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 68.7]],
+        "img": "sources/pages/2023-10-24-1755-p2-9aa4d3.webp"
       }
     },
     {
@@ -4137,6 +5297,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 93]],
         "img": "sources/pages/u7-introduccion-a-qos-p39-10fda3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1102.pdf",
+        "page": 29,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:02 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100], [0, 0, 100, 13.0, 30]],
+        "img": "sources/pages/2023-11-20-1102-p29-4a5744.webp"
       }
     },
     {
@@ -4165,6 +5332,13 @@
         "confidence": "high",
         "crop": [[1.3, 20.9, 99.2, 84.7]],
         "img": "sources/pages/u7-introduccion-a-qos-p51-01b695.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 68.7]],
+        "img": "sources/pages/2023-10-24-1755-p8-9aa4d3.webp"
       }
     },
     {
@@ -4180,7 +5354,14 @@
       "correct": [
         0
       ],
-      "fb": ""
+      "fb": "",
+      "origin": {
+        "file": "revisiones/2023-11-22-1631.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:31 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 30.5]],
+        "img": "sources/pages/2023-11-22-1631-p11-21c2ac.webp"
+      }
     },
     {
       "id": "redes-p2-166",
@@ -4204,6 +5385,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p57-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1801-p9-b7af57.webp"
       }
     },
     {
@@ -4219,7 +5407,14 @@
       "correct": [
         0
       ],
-      "fb": "Esto es verdadero, pues los nodos MPLS también ejecutan protocolos de enrutamiento de nivel 3 (ver “REDES E INTERNET DE ALTA VELOCIDAD. RENDIMIENTO Y CALIDAD DESERVICIO” Autor: STALLINGS, WILLIAMS. 2a Edición, Pearson Prentice Hall, 2004.ISBN 84-205-3921-X. Página 537"
+      "fb": "Esto es verdadero, pues los nodos MPLS también ejecutan protocolos de enrutamiento de nivel 3 (ver “REDES E INTERNET DE ALTA VELOCIDAD. RENDIMIENTO Y CALIDAD DESERVICIO” Autor: STALLINGS, WILLIAMS. 2a Edición, Pearson Prentice Hall, 2004.ISBN 84-205-3921-X. Página 537",
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 1,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 38.3, 100, 66.0]],
+        "img": "sources/pages/2023-11-20-1100-p1-237fef.webp"
+      }
     },
     {
       "id": "redes-p2-168",
@@ -4262,6 +5457,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p60-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-2115.pdf",
+        "page": 24,
+        "label": "Cuestionario de estudio, 22 nov 2023, 21:15 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100], [0, 0, 100, 100, 25]],
+        "img": "sources/pages/2023-11-22-2115-p24-8d592d.webp"
       }
     },
     {
@@ -4292,6 +5494,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 92]],
         "img": "sources/pages/u7-introduccion-a-qos-p58-28360f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p8-b7af57.webp"
       }
     },
     {
@@ -4319,6 +5528,13 @@
         "confidence": "high",
         "crop": [[2.9, 7.6, 94.9, 28.4]],
         "img": "sources/pages/u7-introduccion-a-qos-p54-240386.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1801-p25-b7af57.webp"
       }
     },
     {
@@ -4345,6 +5561,13 @@
         "confidence": "high",
         "crop": [[0, 48, 100, 93]],
         "img": "sources/pages/u7-introduccion-a-qos-p52-26e677.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 61.9]],
+        "img": "sources/pages/2023-10-24-1755-p23-b8f8ed.webp"
       }
     },
     {
@@ -4377,6 +5600,13 @@
         "confidence": "high",
         "crop": [[4.4, 23.7, 93.5, 82.1]],
         "img": "sources/pages/u7-introduccion-a-qos-p56-3fc11f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-0843.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 22 nov 2023, 08:43 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-11-22-0843-p17-b7af57.webp"
       }
     },
     {
@@ -4404,6 +5634,13 @@
         "confidence": "high",
         "crop": [[4.4, 72.3, 87.5, 82.1]],
         "img": "sources/pages/u7-introduccion-a-qos-p61-a2b917.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 4,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p4-b7af57.webp"
       }
     },
     {
@@ -4432,6 +5669,13 @@
         "confidence": "high",
         "crop": [[2.9, 27.5, 90.9, 39.1], [7.9, 81.9, 95.8, 92.8]],
         "img": "sources/pages/u7-introduccion-a-qos-p54-82b3b0.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1525.pdf",
+        "page": 14,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:25 (revisión del aula virtual)",
+        "crop": [[0, 29.3, 100, 100]],
+        "img": "sources/pages/2023-11-22-1525-p14-01b312.webp"
       }
     },
     {
@@ -4460,6 +5704,13 @@
         "confidence": "high",
         "crop": [[2.9, 56.3, 96.1, 92.8], [0, 10, 100, 92, 55]],
         "img": "sources/pages/u7-introduccion-a-qos-p54-fd042e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 23,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 50.6]],
+        "img": "sources/pages/2023-11-21-1859-p23-919c72.webp"
       }
     },
     {
@@ -4489,6 +5740,13 @@
         "confidence": "high",
         "crop": [[9.4, 23.7, 90.8, 44.5], [0, 40, 100, 52, 57]],
         "img": "sources/pages/u7-introduccion-a-qos-p56-1db32d.webp"
+      },
+      "origin": {
+        "file": "revisiones/2025-11-18-1310.pdf",
+        "page": 6,
+        "label": "Cuestionario de estudio, 18 nov 2025, 13:10 (revisión del aula virtual)",
+        "crop": [[0, 1.2, 100, 47.5]],
+        "img": "sources/pages/2025-11-18-1310-p6-9f5363.webp"
       }
     },
     {
@@ -4516,6 +5774,13 @@
         "confidence": "high",
         "crop": [[2.9, 67.1, 94.4, 90.7]],
         "img": "sources/pages/u8-seguridad-y-vpn-p20-c249c9.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 6,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 35.3, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p6-7288a7.webp"
       }
     },
     {
@@ -4539,6 +5804,13 @@
         "confidence": "high",
         "crop": [[0.9, 14.7, 80.6, 26.7]],
         "img": "sources/pages/u8-seguridad-y-vpn-p36-c7b13f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 50.5]],
+        "img": "sources/pages/2023-10-24-1801-p19-79b325.webp"
       }
     },
     {
@@ -4562,6 +5834,13 @@
         "confidence": "high",
         "crop": [[0.9, 15.1, 90.5, 27.1]],
         "img": "sources/pages/u8-seguridad-y-vpn-p13-fccdc7.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1601.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:01 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 53.1]],
+        "img": "sources/pages/2023-11-22-1601-p9-a98a98.webp"
       }
     },
     {
@@ -4590,6 +5869,13 @@
         "confidence": "high",
         "crop": [[2.9, 67.1, 85.3, 77.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p24-342846.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 49.7]],
+        "img": "sources/pages/2023-11-22-1822-p9-25ff85.webp"
       }
     },
     {
@@ -4624,6 +5910,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 100], [0.9, 60.2, 89.7, 71.5, 60]],
         "img": "sources/pages/u8-seguridad-y-vpn-p57-e0309e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1631.pdf",
+        "page": 10,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:31 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 60.3]],
+        "img": "sources/pages/2023-11-22-1631-p10-2fd78b.webp"
       }
     },
     {
@@ -4647,6 +5940,13 @@
         "confidence": "high",
         "crop": [[0.9, 21.5, 90.4, 32.6]],
         "img": "sources/pages/u8-seguridad-y-vpn-p60-1ceb68.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 11,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 47.5]],
+        "img": "sources/pages/2023-11-20-1709-p11-5561ed.webp"
       }
     },
     {
@@ -4665,7 +5965,14 @@
         0
       ],
       "fb": "",
-      "img": "img/redes-p2-183.webp"
+      "img": "img/redes-p2-183.webp",
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 25,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 57.6]],
+        "img": "sources/pages/2023-11-18-2354-p25-b2ca63.webp"
+      }
     },
     {
       "id": "redes-p2-184",
@@ -4689,6 +5996,13 @@
         "confidence": "high",
         "crop": [[2.9, 32.3, 92.5, 43.0]],
         "img": "sources/pages/u8-seguridad-y-vpn-p48-0191da.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1645.pdf",
+        "page": 9,
+        "label": "Cuestionario de estudio, 22 nov 2023, 16:45 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 54.7]],
+        "img": "sources/pages/2023-11-22-1645-p9-d7399f.webp"
       }
     },
     {
@@ -4712,6 +6026,13 @@
         "page": 12,
         "confidence": "high",
         "img": "sources/pages/u8-seguridad-y-vpn-p12.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1657.pdf",
+        "page": 35,
+        "label": "Cuestionario de estudio, 21 nov 2023, 16:57 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 65.9]],
+        "img": "sources/pages/2023-11-21-1657-p35-e4f766.webp"
       }
     },
     {
@@ -4735,6 +6056,13 @@
         "confidence": "high",
         "crop": [[2.9, 67.1, 85.3, 77.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p24-342846.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 52.0]],
+        "img": "sources/pages/2023-11-20-1100-p17-dac266.webp"
       }
     },
     {
@@ -4763,6 +6091,13 @@
         "confidence": "high",
         "crop": [[2.5, 5.6, 97.2, 100]],
         "img": "sources/pages/u8-seguridad-y-vpn-p7-378877.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p12-b7af57.webp"
       }
     },
     {
@@ -4786,6 +6121,13 @@
         "confidence": "high",
         "crop": [[2.9, 27.1, 95.6, 69.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p15-3322bb.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 15,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 62.6]],
+        "img": "sources/pages/2023-10-24-1747-p15-bfaa7a.webp"
       }
     },
     {
@@ -4803,7 +6145,14 @@
         2
       ],
       "fb": "",
-      "img": "img/redes-p2-189.webp"
+      "img": "img/redes-p2-189.webp",
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 3,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 52.1]],
+        "img": "sources/pages/2023-10-24-1801-p3-7df881.webp"
+      }
     },
     {
       "id": "redes-p2-190",
@@ -4825,13 +6174,20 @@
         3,
         4
       ],
-      "fb": "",
+      "fb": "La seguridad de la información se define en la norma ISO 27002 como la preservación de la confidencialidad, la integridad y la disponibilidad. A eso se suman la autenticidad y el no repudio, que importan, por ejemplo, en la firma digital.",
       "source": {
         "file": "sources/u8-seguridad-y-vpn.pdf",
         "page": 6,
         "confidence": "high",
         "crop": [[36.5, 34.1, 93.8, 38.3], [2.5, 62.9, 97.2, 79.0, 7]],
         "img": "sources/pages/u8-seguridad-y-vpn-p6-7ee29a.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 48.2]],
+        "img": "sources/pages/2023-10-24-1747-p12-b2e054.webp"
       }
     },
     {
@@ -4849,7 +6205,14 @@
         0
       ],
       "fb": "",
-      "img": "img/redes-p2-191.webp"
+      "img": "img/redes-p2-191.webp",
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 54.8]],
+        "img": "sources/pages/2023-11-20-1100-p8-0d5348.webp"
+      }
     },
     {
       "id": "redes-p2-192",
@@ -4873,6 +6236,13 @@
         "confidence": "high",
         "crop": [[0.9, 12.5, 95.3, 57.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p46-674a83.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 4,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 50.7]],
+        "img": "sources/pages/2023-11-21-1859-p4-e17714.webp"
       }
     },
     {
@@ -4903,6 +6273,13 @@
         "confidence": "high",
         "crop": [[0.9, 19.8, 96.3, 71.4]],
         "img": "sources/pages/u8-seguridad-y-vpn-p28-c42156.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 66.9]],
+        "img": "sources/pages/2023-10-24-1801-p13-45130f.webp"
       }
     },
     {
@@ -4926,6 +6303,13 @@
         "confidence": "high",
         "crop": [[2.9, 15.1, 55.9, 21.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p15-b39adf.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 17,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 60.5]],
+        "img": "sources/pages/2023-10-24-1822-p17-0bc0bb.webp"
       }
     },
     {
@@ -4949,6 +6333,13 @@
         "confidence": "high",
         "crop": [[2.9, 19.1, 94.0, 29.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p24-ca9ad1.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 7,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 69.9]],
+        "img": "sources/pages/2023-10-24-1755-p7-ffa1c3.webp"
       }
     },
     {
@@ -4981,6 +6372,13 @@
         "confidence": "high",
         "crop": [[0.9, 12.5, 95.3, 57.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p46-674a83.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1801.pdf",
+        "page": 8,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:01 (revisión del aula virtual)",
+        "crop": [[0, 33.9, 100, 100]],
+        "img": "sources/pages/2023-10-24-1801-p8-7254c3.webp"
       }
     },
     {
@@ -4998,7 +6396,14 @@
         2
       ],
       "fb": "",
-      "img": "img/redes-p2-197.webp"
+      "img": "img/redes-p2-197.webp",
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 3,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 58.9]],
+        "img": "sources/pages/2023-10-18-1847-p3-9c8eb8.webp"
+      }
     },
     {
       "id": "redes-p2-198",
@@ -5023,6 +6428,13 @@
         "confidence": "high",
         "crop": [[2.9, 15.1, 95.6, 87.1]],
         "img": "sources/pages/u8-seguridad-y-vpn-p15-d5ad9b.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 12,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 47.3]],
+        "img": "sources/pages/2023-10-18-1847-p12-555fa1.webp"
       }
     },
     {
@@ -5050,6 +6462,13 @@
         "confidence": "high",
         "crop": [[0.9, 17.2, 67.4, 36.6]],
         "img": "sources/pages/u8-seguridad-y-vpn-p29-a3b57c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 14,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p14-b7af57.webp"
       }
     },
     {
@@ -5073,6 +6492,13 @@
         "confidence": "high",
         "crop": [[0.9, 12.5, 95.3, 57.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p46-674a83.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1748.pdf",
+        "page": 30,
+        "label": "Cuestionario de estudio, 22 nov 2023, 17:48 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 49.6]],
+        "img": "sources/pages/2023-11-22-1748-p30-2ac731.webp"
       }
     },
     {
@@ -5097,6 +6523,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 45]],
         "img": "sources/pages/u8-seguridad-y-vpn-p12-96f33e.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-18-1847.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 18 oct 2023, 18:47 (revisión del aula virtual)",
+        "crop": [[0, 36.6, 100, 100]],
+        "img": "sources/pages/2023-10-18-1847-p21-4f2ba9.webp"
       }
     },
     {
@@ -5120,6 +6553,13 @@
         "confidence": "high",
         "crop": [[2.9, 17.7, 95.5, 61.8]],
         "img": "sources/pages/u8-seguridad-y-vpn-p40-d78e14.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 5,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 67.0]],
+        "img": "sources/pages/2023-10-24-1755-p5-699e4d.webp"
       }
     },
     {
@@ -5135,7 +6575,14 @@
       "correct": [
         0
       ],
-      "fb": "Esta afirmación es verdadera, si se examinan la serie de normas ISO/IEC 27000, se puede ver que existen estándares y recomendaciones para todos los niveles."
+      "fb": "Esta afirmación es verdadera, si se examinan la serie de normas ISO/IEC 27000, se puede ver que existen estándares y recomendaciones para todos los niveles.",
+      "origin": {
+        "file": "revisiones/2023-11-21-0905.pdf",
+        "page": 31,
+        "label": "Cuestionario de estudio, 21 nov 2023, 09:05 (revisión del aula virtual)",
+        "crop": [[0, 59.1, 100, 100]],
+        "img": "sources/pages/2023-11-21-0905-p31-310c2d.webp"
+      }
     },
     {
       "id": "redes-p2-204",
@@ -5159,6 +6606,13 @@
         "confidence": "high",
         "crop": [[0.9, 12.5, 94.6, 24.5]],
         "img": "sources/pages/u8-seguridad-y-vpn-p14-f84a6f.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-18-2354.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 18 nov 2023, 23:54 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 54.0]],
+        "img": "sources/pages/2023-11-18-2354-p21-a957b4.webp"
       }
     },
     {
@@ -5183,6 +6637,13 @@
         "confidence": "high",
         "crop": [[0, 0, 100, 50]],
         "img": "sources/pages/u8-seguridad-y-vpn-p10-61fd5c.webp"
+      },
+      "origin": {
+        "file": "revisiones/2025-11-18-1310.pdf",
+        "page": 5,
+        "label": "Cuestionario de estudio, 18 nov 2025, 13:10 (revisión del aula virtual)",
+        "crop": [[0, 1.2, 100, 53.1]],
+        "img": "sources/pages/2025-11-18-1310-p5-67a86e.webp"
       }
     },
     {
@@ -5201,7 +6662,14 @@
         2
       ],
       "fb": "",
-      "img": "img/redes-p2-206.webp"
+      "img": "img/redes-p2-206.webp",
+      "origin": {
+        "file": "revisiones/2023-11-22-1525.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 22 nov 2023, 15:25 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 62.0]],
+        "img": "sources/pages/2023-11-22-1525-p19-0c9559.webp"
+      }
     },
     {
       "id": "redes-p2-207",
@@ -5232,6 +6700,13 @@
         "confidence": "high",
         "crop": [[2.9, 27.0, 77.5, 32.4], [2.9, 75.0, 91.2, 80.4]],
         "img": "sources/pages/u8-seguridad-y-vpn-p48-e29f12.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-20-1709.pdf",
+        "page": 13,
+        "label": "Cuestionario de estudio, 20 nov 2023, 17:09 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 48.8]],
+        "img": "sources/pages/2023-11-20-1709-p13-e0a2d6.webp"
       }
     },
     {
@@ -5258,6 +6733,13 @@
         "confidence": "high",
         "crop": [[2.9, 12.5, 95.4, 84.5]],
         "img": "sources/pages/u8-seguridad-y-vpn-p24-dbd6b3.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 27,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 52.4]],
+        "img": "sources/pages/2023-11-22-1822-p27-149792.webp"
       }
     },
     {
@@ -5276,7 +6758,14 @@
         1
       ],
       "fb": "",
-      "img": "img/redes-p2-209.webp"
+      "img": "img/redes-p2-209.webp",
+      "origin": {
+        "file": "revisiones/2023-11-20-1100.pdf",
+        "page": 3,
+        "label": "Cuestionario de estudio, 20 nov 2023, 11:00 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 57.1]],
+        "img": "sources/pages/2023-11-20-1100-p3-2e2d95.webp"
+      }
     },
     {
       "id": "redes-p2-210",
@@ -5318,6 +6807,13 @@
         "file": "sources/u8-seguridad-y-vpn.pdf",
         "page": 19,
         "confidence": "medium"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1822-p16-b7af57.webp"
       }
     },
     {
@@ -5334,7 +6830,14 @@
         0
       ],
       "fb": "",
-      "img": "img/redes-p2-211.webp"
+      "img": "img/redes-p2-211.webp",
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 18,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p18-b7af57.webp"
+      }
     },
     {
       "id": "redes-p2-212",
@@ -5351,7 +6854,14 @@
         0
       ],
       "fb": "",
-      "img": "img/redes-p2-212.webp"
+      "img": "img/redes-p2-212.webp",
+      "origin": {
+        "file": "revisiones/2023-11-21-1859.pdf",
+        "page": 16,
+        "label": "Cuestionario de estudio, 21 nov 2023, 18:59 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 52.1]],
+        "img": "sources/pages/2023-11-21-1859-p16-ea1621.webp"
+      }
     },
     {
       "id": "redes-p2-213",
@@ -5383,6 +6893,13 @@
         "confidence": "high",
         "crop": [[2.9, 46.6, 95.7, 97.3]],
         "img": "sources/pages/u8-seguridad-y-vpn-p39-7b3c74.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-0843.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 22 nov 2023, 08:43 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 69.3]],
+        "img": "sources/pages/2023-11-22-0843-p21-1e0ab5.webp"
       }
     },
     {
@@ -5410,6 +6927,13 @@
         "page": 43,
         "confidence": "high",
         "img": "sources/pages/u8-seguridad-y-vpn-p43.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-22-1822.pdf",
+        "page": 5,
+        "label": "Cuestionario de estudio, 22 nov 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 7.3, 100, 57.5]],
+        "img": "sources/pages/2023-11-22-1822-p5-9e7445.webp"
       }
     },
     {
@@ -5438,6 +6962,13 @@
         "confidence": "high",
         "crop": [[2.9, 18.2, 93.4, 49.4]],
         "img": "sources/pages/u8-seguridad-y-vpn-p20-331fad.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 6,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 100]],
+        "img": "sources/pages/2023-10-24-1747-p6-b7af57.webp"
       }
     },
     {
@@ -5461,6 +6992,13 @@
         "confidence": "high",
         "crop": [[6.2, 83.3, 93.8, 96.6]],
         "img": "sources/pages/u8-seguridad-y-vpn-p27-a0cfce.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1747.pdf",
+        "page": 21,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:47 (revisión del aula virtual)",
+        "crop": [[0, 0, 100, 68.8]],
+        "img": "sources/pages/2023-10-24-1747-p21-4d16b8.webp"
       }
     },
     {
@@ -5484,6 +7022,13 @@
         "confidence": "high",
         "crop": [[0, 24.4, 92.6, 36.4]],
         "img": "sources/pages/u8-seguridad-y-vpn-p26-884648.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1755.pdf",
+        "page": 15,
+        "label": "Cuestionario de estudio, 24 oct 2023, 17:55 (revisión del aula virtual)",
+        "crop": [[0, 60.8, 100, 100]],
+        "img": "sources/pages/2023-10-24-1755-p15-49ca64.webp"
       }
     },
     {
@@ -5507,6 +7052,13 @@
         "page": 10,
         "confidence": "high",
         "img": "sources/pages/u8-seguridad-y-vpn-p10.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-10-24-1822.pdf",
+        "page": 18,
+        "label": "Cuestionario de estudio, 24 oct 2023, 18:22 (revisión del aula virtual)",
+        "crop": [[0, 26.6, 100, 76.2]],
+        "img": "sources/pages/2023-10-24-1822-p18-ef8483.webp"
       }
     },
     {
@@ -5534,6 +7086,13 @@
         "confidence": "high",
         "crop": [[0.9, 40.4, 84.3, 52.5]],
         "img": "sources/pages/u8-seguridad-y-vpn-p14-8b1d06.webp"
+      },
+      "origin": {
+        "file": "revisiones/2023-11-21-0905.pdf",
+        "page": 19,
+        "label": "Cuestionario de estudio, 21 nov 2023, 09:05 (revisión del aula virtual)",
+        "crop": [[0, 43.1, 100, 100]],
+        "img": "sources/pages/2023-11-21-0905-p19-ba6a2e.webp"
       }
     }
   ]
